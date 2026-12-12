@@ -93,12 +93,12 @@ Everything you'd normally want to change lives in the `CONFIG` and `DATA` blocks
 | Growth estimates | `DATA.growth` |
 | Sanctioning body timeline | `DATA.leagues` |
 | Google Trends data | `DATA.trends` |
-| A whole additional state | **Not yet a one-line edit.** `project()` is state-agnostic, but the Map tab and the Overview mini-map read `MAPS.California` directly and tracks carry no `state` field. Those two renderers need generalising first; then add an outline to `MAPS` |
+| A whole additional state | Four edits, no rendering code: (1) an outline, bounds, optional city anchors and zoom boxes in `MAPS`; (2) an entry in `STATES` (just `name` is enough to start; the optional prose fields have neutral fallbacks); (3) its regions in `DATA.regions`, each with `state:"XX"`; (4) its tracks with `state:"XX"`. A state switcher appears automatically once there is more than one. State-specific story cards, growth estimates and method text are optional `STATES` fields. Sources tagged with a third element (`"CA"`) show only for that state; untagged ones are shared |
 
 Every track record looks like this:
 
 ```js
-{n:"Track Name", c:"City", co:"County", r:"region-key",
+{state:"CA", n:"Track Name", c:"City", co:"County", r:"region-key",
  s:"active", lat:34.02, lon:-118.41,
  f:"Founded 1976", fy:1976,
  w:"https://example.com", d:"CA14", sanction:"USA BMX",
@@ -126,7 +126,7 @@ This is a first-pass compilation, not a registry. California has had well over 3
 - Map projection is a simple equirectangular projection scoped to each state's bounding box in `MAPS` — no tile server, no API key.
 - Map markers are re-sized to the screen: the map is a fixed-width SVG that the browser shrinks on phones, so `scaleMarkers()` grows the dots (and their tap targets) back up on narrow screens. The Bay Area and LA Basin zoom buttons are the answer to the extra overlap in dense areas.
 - Layout: the header is sticky on tablets and desktops and scrolls away on phones; the tab bar sticks beneath it using a measured `--top-h` offset rather than a hard-coded number, so it can't end up hidden if the header changes height.
-- Embedding: a `#tab` in the URL opens that tab, on load and on `hashchange`. The main site's wrapper page can also send `{type:"pmr-hash", hash:"#map"}` by `postMessage`; only `postmillenniumrenaissance.com` origins are honoured. In a page we don't control (a Pinkbike post) neither route fires and the tool opens on its default tab.
+- Embedding: a `#tab` in the URL opens that tab, and `#co/map` opens another state's tab (the default state needs no prefix, so older `#map` links keep working). This works on load and on `hashchange`. The main site's wrapper page can also send `{type:"pmr-hash", hash:"#map"}` by `postMessage`; only `postmillenniumrenaissance.com` origins are honoured. In a page we don't control (a Pinkbike post) neither route fires and the tool opens on its default tab.
 - The `<meta>` and Open Graph tags in `<head>` carry a static copy of the track count, because link previews don't run JavaScript. Update the "128" there when the count changes.
 
 ## License / attribution
