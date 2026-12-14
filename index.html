@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BMX Tracks in California — Post Millennium Renaissance</title>
-<meta name="description" content="An interactive atlas of 128 BMX race tracks in California — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<title>BMX Tracks in California and Colorado — Post Millennium Renaissance</title>
+<meta name="description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta name="theme-color" content="#222427"><!-- no-JS fallback; syncThemeColor() keeps it in step with the chosen scheme -->
 
 <!-- Icons are the PMR antler mark, relative paths because this page is served from a
@@ -15,17 +15,17 @@
 <link rel="canonical" href="https://postmillennium-mtb.github.io/bmx/">
 
 <!-- Link-preview tags. These are a STATIC copy of the headline numbers: crawlers and chat
-     apps don't run JavaScript, so update the "128" in the description and og/twitter
+     apps don't run JavaScript, so update the "150" in the description and og/twitter
      descriptions below whenever the track count changes. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Post Millennium Renaissance">
-<meta property="og:title" content="BMX Tracks in California — Post Millennium Renaissance">
-<meta property="og:description" content="An interactive atlas of 128 BMX race tracks in California — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<meta property="og:title" content="BMX Tracks in California and Colorado — Post Millennium Renaissance">
+<meta property="og:description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta property="og:url" content="https://postmillennium-mtb.github.io/bmx/">
 <meta property="og:image" content="https://postmillennium-mtb.github.io/bmx/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="BMX Tracks in California — Post Millennium Renaissance">
-<meta name="twitter:description" content="An interactive atlas of 128 BMX race tracks in California — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<meta name="twitter:title" content="BMX Tracks in California and Colorado — Post Millennium Renaissance">
+<meta name="twitter:description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta name="twitter:image" content="https://postmillennium-mtb.github.io/bmx/apple-touch-icon.png">
 
 <!-- ==========================================================================
@@ -576,7 +576,7 @@ const CONFIG = {
   site:{
     name:"Post Millennium Renaissance",
     homeUrl:"https://postmillenniumrenaissance.com/",
-    compiled:"November 2026"
+    compiled:"December 2026"
     // theme memory key: see THEME_STORAGE_KEY in the <head> script
   },
   /* ------------------------------------------------------------------
@@ -674,7 +674,7 @@ const CONF = {
    MAPS — state outlines as [lat, lon] rings, keyed by the two-letter state code that
    tracks carry in their `state` field.
    TO ADD A STATE: add a key here (`name`, `bounds`, `outline`, optional `cities` and
-   `zooms`), a matching entry in STATES below, regions in DATA.regions, and tracks with
+   `zooms`, and `height` for a state much wider than it is tall), a matching entry in STATES below, regions in DATA.regions, and tracks with
    that `state`. The Map tab, Overview mini-map and state switcher pick it up.
    ========================================================================== */
 const MAPS = {
@@ -714,6 +714,25 @@ const MAPS = {
     zooms:{
       bay:{label:"Bay Area", bounds:{latMin:36.9, latMax:38.9, lonMin:-123.3, lonMax:-121.0}},
       la: {label:"LA Basin", bounds:{latMin:33.35,latMax:34.95,lonMin:-119.1, lonMax:-117.0}}
+    }
+  },
+  CO:{
+    name:"Colorado",
+    bounds:{latMin:36.9, latMax:41.1, lonMin:-109.15, lonMax:-101.95},
+    height:560,      /* Colorado is a wide rectangle, so the canvas is shorter than the 840 default */
+    /* The state is a four-sided figure bounded by 37°N, 41°N, 102°02'48"W and 109°02'48"W. */
+    outline:[
+      [41.00,-109.047],[41.00,-102.047],[37.00,-102.047],[37.00,-109.047]
+    ],
+    cities:[
+      {name:"Denver",lat:39.74,lon:-104.99},
+      {name:"Colorado Springs",lat:38.83,lon:-104.82},
+      {name:"Fort Collins",lat:40.59,lon:-105.08},
+      {name:"Grand Junction",lat:39.06,lon:-108.55},
+      {name:"Durango",lat:37.28,lon:-107.88}
+    ],
+    zooms:{
+      front:{label:"Front Range", bounds:{latMin:38.6, latMax:40.7, lonMin:-105.4, lonMax:-104.5}}
     }
   }
 };
@@ -767,6 +786,32 @@ const STATES = {
     error had already been copied around for years. That is the Draft tier in one story.`}
     ],
     scopeTail:"several California cities have replaced a lost race track with exactly those facilities."
+  },
+  CO:{
+    name:"Colorado",
+    feature:"higherGround",
+    districtExample:"CO02",
+    heroHtml:(n,racing)=>`An atlas of ${n} BMX race tracks across Colorado — the ones racing now, the ones whose
+     USA BMX sanction lapsed, and the newest: a nonprofit track in La Jara that opened in August 2026 at
+     7,605 feet. ${racing} tracks in the state are confirmed to be holding races.`,
+    readHtml:c=>`${c.racing} Colorado tracks have held USA BMX–sanctioned races within the last few months.
+    ${c.unconfirmed} lost their sanction in the last several years and have not been reconfirmed either way.
+    ${c.closed} have had no sanctioned racing for a decade or more.`,
+    confNote:"Colorado has no Draft tier: every record comes from USA BMX's own track registry and race-results database. The Estimated tier marks tracks whose sanction lapsed — evidence that racing stopped, not that the track is gone.",
+    methodIntro:"Colorado is built almost entirely from USA BMX's public track registry and race-results database, so it is strong on every track that ever held a sanctioned race and silent on tracks that never did. The state's 1970s–90s tracks, and any unsanctioned track, are not researched yet.",
+    methodCallouts:[
+      {html:`<b>How a sanction gap is read.</b> A track with sanctioned racing in the last few months is Active. A track
+    that is marked inactive in the registry with no sanctioned racing for ten years or more is Closed — meaning
+    <em>sanctioned racing ended</em>; a track can still be ridden unsanctioned. Anything in between is Unconfirmed.
+    Spot searches for closure reports on the lapsed tracks (Steamboat Springs, Berthoud, Greeley, Montrose) found
+    none, so no Colorado record is closed on news evidence alone.`},
+      {warn:true, html:`<b>Registry dates are partial.</b> Many tracks show a first race of 2001 in the registry, which is a
+    placeholder from the data migration, not a founding date. Founding years are therefore shown only where a
+    track states one itself (Dacono, Crown Mountain) or the opening is documented (Higher Ground, South Park).
+    Addresses can disagree too: USA BMX's press release puts Higher Ground at 312 S. Main St, while the registry
+    lists 635 Main Street South. The pin uses the registry coordinates.`}
+    ],
+    scopeTail:"Colorado towns have a long record of building bike parks and pump tracks beside, or instead of, race tracks."
   }
 };
 
@@ -785,7 +830,13 @@ DATA.regions = {
   "sac":  {state:"CA", label:"Sacramento Valley & Foothills"},
   "bay":  {state:"CA", label:"San Francisco Bay Area"},
   "nc":   {state:"CA", label:"North Coast & Far North"},
-  "sierra":{state:"CA", label:"Sierra Nevada & Eastern CA"}
+  "sierra":{state:"CA", label:"Sierra Nevada & Eastern CA"},
+  "co-nfr":{state:"CO", label:"Northern Front Range"},
+  "co-dm": {state:"CO", label:"Denver Metro"},
+  "co-sfr":{state:"CO", label:"Southern Front Range"},
+  "co-mtn":{state:"CO", label:"Central & Northern Mountains"},
+  "co-ws": {state:"CO", label:"Western Slope"},
+  "co-sw": {state:"CO", label:"Southwest & San Luis Valley"}
 };
 
 /* --- The origin story shown in the collapsed card at the top --- */
@@ -1040,7 +1091,63 @@ DATA.tracks = [
   {state:"CA",n:"Rad E Cal BMX",c:"Fresno",co:"Fresno",r:"sjv",s:"closed",lat:36.746,lon:-119.772,f:"c. 1980",fy:1980,w:"",d:"",sanction:"UBR",conf:"draft",
    note:"Fresno also had an earlier NBA track off the side of Highway 99."},
   {state:"CA",n:"Visalia BMX",c:"Visalia",co:"Tulare",r:"sjv",s:"closed",lat:36.330,lon:-119.292,f:"1970s–80s",fy:1979,w:"",d:"",sanction:"Unknown",conf:"draft",note:""},
-  {state:"CA",n:"Manteca BMX",c:"Manteca",co:"San Joaquin",r:"sjv",s:"closed",lat:37.797,lon:-121.216,f:"1970s–80s",fy:1979,w:"",d:"",sanction:"Unknown",conf:"draft",note:""}
+  {state:"CA",n:"Manteca BMX",c:"Manteca",co:"San Joaquin",r:"sjv",s:"closed",lat:37.797,lon:-121.216,f:"1970s–80s",fy:1979,w:"",d:"",sanction:"Unknown",conf:"draft",note:""},
+
+  /* ---------- COLORADO — NORTHERN FRONT RANGE ---------- */
+  {state:"CO",n:"Twin Silo BMX",c:"Fort Collins",co:"Larimer",r:"co-nfr",s:"active",lat:40.511833,lon:-105.015689,f:"Unknown",fy:null,w:"https://www.facebook.com/pages/Epic-BMX-Fort-Collins/249487688407626",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"5400 Ziegler Rd. Sanctioned race results are posted through November 2026. USA BMX lists the track as Twin Silo BMX; the Facebook page linked here is still titled Epic BMX Fort Collins."},
+  {state:"CO",n:"Dacono BMX",c:"Dacono",co:"Weld",r:"co-nfr",s:"active",lat:40.080637,lon:-104.934701,f:"2001",fy:2001,w:"https://usabmx.com/tracks/1638/about",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"113 Forest Ave. Founded in 2001 and run by the nonprofit BMX of the Rockies, which calls it the “Greatest of All Tracks.” Hosts local races, practices, beginner leagues, clinics and state-level events; sanctioned races continue through December 2026."},
+  {state:"CO",n:"Berthoud BMX",c:"Berthoud",co:"Larimer",r:"co-nfr",s:"closed",lat:40.300476,lon:-105.092468,f:"Unknown",fy:null,w:"",d:"CO02",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. Last sanctioned activity was a practice session on October 29, 2013, and the registry now marks the track inactive. No closure report was found. The Town of Berthoud’s 2023 Berthoud Bike Park is a separate facility and not a race track."},
+  {state:"CO",n:"Greeley BMX",c:"Greeley",co:"Weld",r:"co-nfr",s:"closed",lat:40.4303202,lon:-104.7788723,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. 6224 W 3rd St. The last sanctioned race on record is October 30, 2005, and the registry marks the track inactive. Earlier dates in the record are migration placeholders."},
+  {state:"CO",n:"Longmont BMX",c:"Erie",co:"Weld",r:"co-nfr",s:"closed",lat:40.0225587,lon:-105.0402623,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. Listed under the name Longmont BMX at 1480 Serene Dr in Erie. Sanctioned race records run 2006–2007, and the registry marks the track inactive."},
+  {state:"CO",n:"Colorado Indoor BMX",c:"Greeley",co:"Weld",r:"co-nfr",s:"unconfirmed",lat:40.439604,lon:-104.703769,f:"Sanctioned from 2010",fy:null,w:"https://www.facebook.com/Colorado-Indoor-Bmx-151993631552486/timeline/",d:"CO02",sanction:"USA BMX",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. An indoor track at 529 N 15th Ave. Sanctioned district races ran January 2010 to March 2018; a Greeley Indoor BMX record at the same address held a short run of sanctioned races in early 2021. The registry marks both inactive. No closure report was found."},
+
+  /* ---------- COLORADO — DENVER METRO ---------- */
+  {state:"CO",n:"Mile High BMX",c:"Denver",co:"Jefferson",r:"co-dm",s:"active",lat:39.652265,lon:-105.1005,f:"Unknown",fy:null,w:"https://usabmx.com/tracks/1947/about",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"3606 S Independence St. Calls itself the longest track in Colorado and one of the longest in the USA. The track’s page lists an April–September schedule of Thursday and Sunday racing with Tuesday practice, and notes seasonal closures; sanctioned results are posted through November 2026. County is inferred from the pin."},
+  {state:"CO",n:"County Line BMX",c:"Centennial",co:"Arapahoe",r:"co-dm",s:"active",lat:39.564577,lon:-104.937458,f:"Unknown",fy:null,w:"http://www.sspr.org/county-line-bmx",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"8560 S Colorado Blvd. Listed on the South Suburban Parks and Recreation site; sanctioned race results are posted through November 2026."},
+
+  /* ---------- COLORADO — SOUTHERN FRONT RANGE ---------- */
+  {state:"CO",n:"Cross Creek BMX",c:"Fountain",co:"El Paso",r:"co-sfr",s:"active",lat:38.71276,lon:-104.684705,f:"Unknown",fy:null,w:"https://www.facebook.com/CrossCreekBMXCO",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"8115 Parkglen Dr. Sanctioned race results are posted through October 2026."},
+  {state:"CO",n:"Pikes Peak BMX",c:"Colorado Springs",co:"El Paso",r:"co-sfr",s:"unconfirmed",lat:38.950548,lon:-104.777631,f:"Unknown",fy:null,w:"",d:"CO03",sanction:"USA BMX",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. 8270 Lexington Dr. The last sanctioned race on record is November 12, 2022; the registry now marks the track inactive and its former USA BMX track page no longer loads. A refurbished track reopened here in April 2019, per KOAA. No closure report was found, so it may still operate without a sanction."},
+  {state:"CO",n:"Southern Colorado Indoor BMX",c:"Colorado Springs",co:"El Paso",r:"co-sfr",s:"closed",lat:38.822361,lon:-104.845651,f:"Sanctioned from 2006",fy:null,w:"",d:"CO02",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. An indoor track. Sanctioned district race records run November 2006 to April 2012, and the registry marks it inactive. Two records exist under this name; they are treated here as one facility."},
+
+  /* ---------- COLORADO — CENTRAL & NORTHERN MOUNTAINS ---------- */
+  {state:"CO",n:"Eagle County BMX",c:"Eagle",co:"Eagle",r:"co-mtn",s:"active",lat:39.6422818,lon:-106.8156061,f:"Unknown",fy:null,w:"https://www.facebook.com/eaglecombmx",d:"CO01",sanction:"USA BMX",conf:"verified",
+   note:"1700 Bull Pasture Rd. Sanctioned race results are posted through October 2026."},
+  {state:"CO",n:"Crown Mountain BMX Park",c:"El Jebel",co:"Eagle",r:"co-mtn",s:"active",lat:39.3919657,lon:-107.099886,f:"Organization formed 2012",fy:2012,w:"https://usabmx.com/tracks/1964/about",d:"CO01",sanction:"USA BMX",conf:"verified",
+   note:"501 Eagle County Drive. Formed in 2012 and run by the nonprofit Roaring Fork Cycling; summer racing is on Thursday evenings, May through September. The track sits within Crown Mountain Park, alongside a paved pump track and dirt-jump lines."},
+  {state:"CO",n:"Steamboat Springs BMX",c:"Steamboat Springs",co:"Routt",r:"co-mtn",s:"unconfirmed",lat:40.484715,lon:-106.837696,f:"Sanctioned from 2012",fy:null,w:"https://www.facebook.com/steamboatBMX/",d:"CO01",sanction:"USA BMX",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. 285 Howelsen Parkway. The last sanctioned activity on record is a practice session in August 2021, and the registry marks the track inactive. No closure report was found."},
+  {state:"CO",n:"South Park BMX",c:"Fairplay",co:"Park",r:"co-mtn",s:"closed",lat:39.228513,lon:-105.992253,f:"Spring 2011",fy:2011,w:"",d:"CO01",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. Opened in spring 2011 by the South Park Parks and Recreation District, per its USA BMX listing. The last sanctioned race on record is October 20, 2013, and the registry marks the track inactive; the listing’s race-schedule text appears stale. Not the South Park BMX in Bethel Park, Pennsylvania."},
+
+  /* ---------- COLORADO — WESTERN SLOPE ---------- */
+  {state:"CO",n:"Grand Valley BMX",c:"Grand Junction",co:"Mesa",r:"co-ws",s:"active",lat:39.038153,lon:-108.538485,f:"Unknown",fy:null,w:"http://www.grandvalleybmx.com",d:"CO01",sanction:"USA BMX",conf:"verified",
+   note:"2785 U.S. Highway 50. Sanctioned races are posted through December 2026; the track’s page describes Sunday racing from March into mid-December."},
+  {state:"CO",n:"Montrose BMX",c:"Montrose",co:"Montrose",r:"co-ws",s:"closed",lat:38.489078,lon:-107.87261,f:"Unknown",fy:null,w:"",d:"CO01",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. USA BMX listings place the track at the Montrose County Fairgrounds. The last sanctioned activity on record is a practice session on October 31, 2013, and the registry marks the track inactive."},
+  {state:"CO",n:"Olathe BMX",c:"Olathe",co:"Montrose",r:"co-ws",s:"closed",lat:38.605989,lon:-107.983289,f:"Unknown",fy:null,w:"",d:"CO01",sanction:"USA BMX (ABA-era record)",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. The last sanctioned race on record is September 28, 2013, and the registry marks the track inactive."},
+  {state:"CO",n:"Montrose West BMX",c:"Naturita",co:"Montrose",r:"co-ws",s:"unconfirmed",lat:38.220979,lon:-108.57293,f:"Sanctioned from 2017",fy:null,w:"https://www.facebook.com/montrosewestbmx/",d:"CO03",sanction:"USA BMX",conf:"estimated",
+   note:"From USA BMX's track registry and race-results database. 411 W Second St, Naturita. Sanctioned races run from May 2017 to November 2018 (a 2018 state race was held here, per Cortez BMX), and the registry marks it inactive. A second record, West End BMX, shares the town and is treated as the same track."},
+
+  /* ---------- COLORADO — SOUTHWEST & SAN LUIS VALLEY ---------- */
+  {state:"CO",n:"Durango BMX",c:"Durango",co:"La Plata",r:"co-sw",s:"active",lat:37.248325,lon:-107.873152,f:"Unknown",fy:null,w:"http://dgobmx.com/",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"360 S Camino del Rio. Sanctioned race results are posted through October 2026."},
+  {state:"CO",n:"Cortez BMX",c:"Cortez",co:"Montezuma",r:"co-sw",s:"active",lat:37.355946,lon:-108.566095,f:"Unknown",fy:null,w:"http://www.cortezbmx.org",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"1425 E Empire St, near Parque Da Vida. The season runs mid-May to the end of September, with racing Monday nights and every other Saturday."},
+  {state:"CO",n:"Higher Ground BMX",c:"La Jara",co:"Conejos",r:"co-sw",s:"active",lat:37.2715698,lon:-105.9509626,f:"Opened August 2026",fy:2026,w:"https://www.usabmx.com/news-and-media/6/2026-08-07/USA-BMX-Track-Development-Expands-in-Colorado-with-Grand-Opening-of-Higher-Ground-BMX-in-La-Jara?id=2110",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"A new nonprofit track whose grand opening was August 15, 2026. USA BMX describes it as the highest-elevation sanctioned track in the nation, at 7,605 feet. Its press release gives 312 S. Main St; the registry lists 635 Main Street South."}
 ];
 
 /* --------------------------------------------------------------------------
@@ -1131,6 +1238,10 @@ DATA.sources = [
   ["OpenStreetMap contributors (Nominatim geocoder)","Map coordinates for the Lancaster address, the Livermore course intersection and Irvine Lake, added in the November 2026 pass. © OpenStreetMap contributors, ODbL.","CA"],
   ["SoCal BMX — Saddleback BMX project page (update of October 10, 2026)","The nonprofit's own account of the planned Irvine Lake track and what it is still fundraising for.","CA"],
   ["Silver Dollar BMX on Facebook","The club's own updates on rebuilding the track after setbacks in 2025.","CA"],
+  ["USA BMX \u2014 public track registry and race-results database (usabmx.com)","The source for every Colorado record: addresses, coordinates, district codes, and the dates of each track's first and last sanctioned race, read in December 2026.","CO"],
+  ["USA BMX track pages \u2014 Mile High, Dacono, Cortez and Crown Mountain","Each track's own description: Dacono's 2001 founding and nonprofit operator, Crown Mountain's 2012 formation, seasons and race days.","CO"],
+  ["USA BMX press release \u2014 Higher Ground BMX grand opening (August 7, 2026)","Higher Ground BMX in La Jara: the August 15, 2026 opening, the nonprofit operator, the 7,605-foot elevation claim and the 312 S. Main St address.","CO"],
+  ["KOAA News 5 \u2014 \u201cBMX bikers are pumped\u201d (April 2019)","Pikes Peak BMX: the refurbished track reopened at Lexington Dr in April 2019.","CO"],
   ["Google Trends — US search interest for \u201cBMX\u201d, 2004–present","Digitized from a screenshot supplied by the user; annual averages are approximate."]
 ];
 
@@ -1337,7 +1448,7 @@ const state = { st:DEFAULT_STATE, activeTab:"overview", q:"", region:"all", stat
 const cur = () => STATES[state.st];                                           // config of the selected state
 const tracksNow = () => DATA.tracks.filter(t=>t.state===state.st);            // its tracks
 const regionKeysNow = () => Object.keys(DATA.regions).filter(k=>DATA.regions[k].state===state.st);
-const zoomsNow = () => ({full:{label:"Full State",bounds:null}, ...(MAPS[state.st].zooms||{})});
+const zoomsNow = () => ({full:{label:"Full State",bounds:null,height:MAPS[state.st].height}, ...(MAPS[state.st].zooms||{})});
 const flagsInUse = () => Object.keys(FLAGS).filter(k=>tracksNow().some(t=>t[k]===true));   // only flags this state uses
 const COMPILED_YEAR = +CONFIG.site.compiled.match(/\d{4}/)[0];                // "November 2026" -> 2026
 /* "Span" tile on Overview: earliest founding year in the state to the compile year. */
@@ -1437,6 +1548,25 @@ DATA.silverDollar = {
     "Silver Dollar BMX ran for two decades on a 30-year, no-cost lease beside the Silver Dollar Fairgrounds in Chico, incorporated as a nonprofit in <strong>2000</strong>.",
     "In <strong>2021</strong>, the City of Chico reclaimed the site for emergency homeless housing, following the outcome of <em>Warren v. City of Chico</em>. The track closed that November, with no fallback site lined up.",
     "Volunteers have since been rebuilding at a new location near the Chico Municipal Airport, under construction since 2023. As of late 2025, the new track was <strong>still not racing</strong>. In November 2026 the club's Facebook page showed it still working to rebuild after setbacks in 2025, with no opening announced — a well-known California BMX track effectively erased from the calendar for years by a single land-use decision, not by a lack of riders."
+  ]
+};
+
+DATA.higherGround = {
+  year:"2026",
+  title:"Higher Ground BMX \u2014 the highest sanctioned track in the US",
+  tease:"A nonprofit track opened in La Jara in August 2026, at 7,605 feet. Tap to read how it came together.",
+  facts:[
+    ["Grand opening","August 15, 2026"],
+    ["Location","La Jara, in Colorado\u2019s San Luis Valley"],
+    ["Elevation","7,605 feet \u2014 the highest sanctioned track in the US, per USA BMX"],
+    ["Track","950 feet plus, with a concrete starting hill"],
+    ["Operator","Julian Espinoza, who also designed it"]
+  ],
+  paragraphs:[
+    "<strong>Higher Ground BMX</strong> is a new nonprofit track in La Jara, built to serve riders across Southern Colorado and Northern New Mexico. It held its grand opening on <strong>August 15, 2026</strong>.",
+    "The track was designed by <strong>Julian Espinoza</strong>, a longtime racer and track designer who now runs it. It is a 950-foot-plus layout with a concrete starting hill, wide turns and jumps built for both beginners and experienced riders.",
+    "USA BMX\u2019s press release says it is the highest-elevation sanctioned BMX track in the nation, at 7,605 feet. Sponsors and the town of La Jara supported the build, along with the Gates Foundation and a group of volunteers who shaped, tested and maintain the track.",
+    "<strong>A note on the address.</strong> The press release places the track at 312 S. Main St, while USA BMX\u2019s registry lists 635 Main Street South. The map pin uses the registry\u2019s coordinates."
   ]
 };
 
@@ -1592,8 +1722,9 @@ function watchMarkerScale(){
 }
 
 function renderMap(){
-  const baseMap=MAPS[state.st], ZOOMS=zoomsNow(), W=CONFIG.map.width, H=CONFIG.map.height, pad=CONFIG.map.padding;
+  const baseMap=MAPS[state.st], ZOOMS=zoomsNow(), W=CONFIG.map.width, pad=CONFIG.map.padding;
   const zoomKey = ZOOMS[state.zoom] ? state.zoom : "full";
+  const H = ZOOMS[zoomKey].height || CONFIG.map.height;   // canvas height; wide states and flat zooms can set their own
   const zoomBounds = ZOOMS[zoomKey].bounds || baseMap.bounds;
   const view = {bounds:zoomBounds};                 // what project() actually reads
   const margin = 0.08;                               // deg of lat/lon slack at the edge
@@ -2158,6 +2289,7 @@ function buildOrigin(){
 function renderChrome(){
   const S=cur(), all=tracksNow(), racing=all.filter(isRacing).length;
   $("#topName").textContent = "BMX Tracks in "+S.name;
+  document.title = "BMX Tracks in "+S.name+" \u2014 "+CONFIG.site.name;
   $("#heroState").textContent = S.name;
   $("#topSub").textContent = `${all.length} tracks · ${racing} confirmed racing`;
   $("#heroSub").innerHTML = S.heroHtml

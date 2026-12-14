@@ -1,6 +1,6 @@
-# BMX Tracks in California
+# BMX Tracks in California and Colorado
 
-An interactive atlas of BMX race tracks in California — active, unconfirmed, and closed — from the sport's 1969 origin in a Los Angeles city park to today. Built for [Post Millennium Renaissance](https://postmillenniumrenaissance.com/).
+An interactive atlas of BMX race tracks in California and Colorado — active, unconfirmed, and closed — from the sport's 1969 origin in a Los Angeles city park to today. A state switcher under the page title moves between the two. Built for [Post Millennium Renaissance](https://postmillenniumrenaissance.com/).
 
 Single-file HTML. No build step, no external dependencies, no CDN calls. Open it in a browser and it runs.
 
@@ -8,12 +8,12 @@ Single-file HTML. No build step, no external dependencies, no CDN calls. Open it
 
 ## What's in it
 
-128 tracks across 9 California regions and 39 counties, presented over seven tabs:
+150 tracks: 128 across 9 California regions and 39 counties, and 22 across 6 Colorado regions. Presented over seven tabs (Colorado has six; it has no Growth tab):
 
 | Tab | What it shows |
 |---|---|
 | **Overview** | Headline counts, a plain-language key to the four track statuses, and a regional breakdown |
-| **Map** | A hand-drawn SVG of California (no map tiles, no Leaflet) with every track plotted |
+| **Map** | A hand-drawn SVG of the selected state (no map tiles, no Leaflet) with every track plotted |
 | **Directory** | A searchable, sortable table of every track and its sourcing |
 | **Growth** | Estimated track count by five-year increment, 1970–2025, as a banded line chart |
 | **Sanctioning Bodies** | A parallel timeline of BMX's competing governing bodies (NBA, ABA, NBL, UBR, USA BMX) |
@@ -55,7 +55,7 @@ Every record also carries a confidence tier, independent of status:
 - **Estimated** — sourced from an archived ABA/NBL statewide directory dated circa 2010–11; a real lead, not individually reconfirmed
 - **Draft** — sourced from rider recollection (forum threads) rather than a primary source; treat names and dates as approximate
 
-Currently: 23 verified, 31 estimated, 74 draft. The draft tier is large by design — most closed 1970s–80s tracks survive only in rider memory, and that's worth recording, but it's a different kind of fact than a published schedule. Marker opacity on the map follows this tier directly: the fainter a marker, the thinner the evidence behind it.
+Currently: 34 verified, 42 estimated, 74 draft (California 23 / 31 / 74; Colorado 11 / 11 / 0). The draft tier is large by design — most closed 1970s–80s tracks survive only in rider memory, and that's worth recording, but it's a different kind of fact than a published schedule. Marker opacity on the map follows this tier directly: the fainter a marker, the thinner the evidence behind it.
 
 ---
 
@@ -93,7 +93,7 @@ Everything you'd normally want to change lives in the `CONFIG` and `DATA` blocks
 | Growth estimates | `DATA.growth` |
 | Sanctioning body timeline | `DATA.leagues` |
 | Google Trends data | `DATA.trends` |
-| A whole additional state | Four edits, no rendering code: (1) an outline, bounds, optional city anchors and zoom boxes in `MAPS`; (2) an entry in `STATES` (just `name` is enough to start; the optional prose fields have neutral fallbacks); (3) its regions in `DATA.regions`, each with `state:"XX"`; (4) its tracks with `state:"XX"`. A state switcher appears automatically once there is more than one. State-specific story cards, growth estimates and method text are optional `STATES` fields. Sources tagged with a third element (`"CA"`) show only for that state; untagged ones are shared |
+| A whole additional state | Four edits, no rendering code: (1) an outline, bounds, optional city anchors and zoom boxes in `MAPS` (plus an optional `height` for a state much wider than tall, as Colorado does); (2) an entry in `STATES` (just `name` is enough to start; the optional prose fields have neutral fallbacks); (3) its regions in `DATA.regions`, each with `state:"XX"`; (4) its tracks with `state:"XX"`. A state switcher appears automatically once there is more than one. State-specific story cards, growth estimates and method text are optional `STATES` fields. Sources tagged with a third element (`"CA"`) show only for that state; untagged ones are shared |
 
 Every track record looks like this:
 
@@ -113,6 +113,8 @@ Every track record looks like this:
 
 Full source list and a worked example of why the confidence tiers matter live in the **Method & Sources** tab inside the tool itself — that's the canonical version, kept in sync with the data. Primary sources include USA BMX's live event pages and press releases, the Golden State BMX / NorCal 4-Star Series schedule, an archived ABA/NBL statewide track directory (circa 2010–11), regional newspaper coverage of specific closures and openings, Wikipedia's sanctioning-body histories, and BMXmuseum.com rider-recollection forum threads for pre-2000s tracks.
 
+**Colorado** is built almost entirely from USA BMX's public track registry and race-results database (addresses, coordinates, districts, and the first and last sanctioned race dates), plus each track's own page and a few news items. It covers every Colorado track that ever held a sanctioned race since the early 2000s; the state's 1970s–90s tracks and any track that never sanctioned are not yet researched. A track with sanctioned racing in the last few months is Active; one marked inactive with no sanctioned racing for ten years or more is Closed (sanctioned racing ended, not necessarily the track); anything between is Unconfirmed. Registry placeholder records with no address and no races were left out.
+
 This is a first-pass compilation, not a registry. California has had well over 300 BMX tracks come and go since 1969; most left almost no durable record. Roughly a third of the currently-listed tracks rest on that single 2010–11 directory and haven't been individually reconfirmed — the single highest-value next step for this dataset.
 
 ---
@@ -127,7 +129,7 @@ This is a first-pass compilation, not a registry. California has had well over 3
 - Map markers are re-sized to the screen: the map is a fixed-width SVG that the browser shrinks on phones, so `scaleMarkers()` grows the dots (and their tap targets) back up on narrow screens. The Bay Area and LA Basin zoom buttons are the answer to the extra overlap in dense areas.
 - Layout: the header is sticky on tablets and desktops and scrolls away on phones; the tab bar sticks beneath it using a measured `--top-h` offset rather than a hard-coded number, so it can't end up hidden if the header changes height.
 - Embedding: a `#tab` in the URL opens that tab, and `#co/map` opens another state's tab (the default state needs no prefix, so older `#map` links keep working). This works on load and on `hashchange`. The main site's wrapper page can also send `{type:"pmr-hash", hash:"#map"}` by `postMessage`; only `postmillenniumrenaissance.com` origins are honoured. In a page we don't control (a Pinkbike post) neither route fires and the tool opens on its default tab.
-- The `<meta>` and Open Graph tags in `<head>` carry a static copy of the track count, because link previews don't run JavaScript. Update the "128" there when the count changes.
+- The `<meta>` and Open Graph tags in `<head>` carry a static copy of the track count, because link previews don't run JavaScript. Update the "150" there (the combined count across all states) when it changes.
 
 ## License / attribution
 
