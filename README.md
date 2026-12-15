@@ -8,7 +8,7 @@ Single-file HTML. No build step, no external dependencies, no CDN calls. Open it
 
 ## What's in it
 
-150 tracks: 128 across 9 California regions and 39 counties, and 22 across 6 Colorado regions. Presented over seven tabs (Colorado has six; it has no Growth tab):
+157 tracks: 135 across 9 California regions and 40 counties, and 22 across 6 Colorado regions. Presented over seven tabs (Colorado has six; it has no Growth tab):
 
 | Tab | What it shows |
 |---|---|
@@ -52,10 +52,10 @@ If you're extending this file, a new status should only exist if it answers "cou
 Every record also carries a confidence tier, independent of status:
 
 - **Verified** — confirmed via a current (2024–2026) source: a live schedule, recent news coverage, an active event page
-- **Estimated** — sourced from an archived ABA/NBL statewide directory dated circa 2010–11; a real lead, not individually reconfirmed
+- **Estimated** — sourced from an archived ABA/NBL statewide directory dated circa 2010–11, or from a listing printed at the time in a BMX magazine or local newspaper; a real lead, not individually reconfirmed
 - **Draft** — sourced from rider recollection (forum threads) rather than a primary source; treat names and dates as approximate
 
-Currently: 34 verified, 42 estimated, 74 draft (California 23 / 31 / 74; Colorado 11 / 11 / 0). The draft tier is large by design — most closed 1970s–80s tracks survive only in rider memory, and that's worth recording, but it's a different kind of fact than a published schedule. Marker opacity on the map follows this tier directly: the fainter a marker, the thinner the evidence behind it.
+Currently: 46 verified, 46 estimated, 65 draft (California 35 / 35 / 65; Colorado 11 / 11 / 0). The draft tier is large by design — most closed 1970s–80s tracks survive only in rider memory, and that's worth recording, but it's a different kind of fact than a published schedule. Marker opacity on the map follows this tier directly: the fainter a marker, the thinner the evidence behind it.
 
 ---
 
@@ -115,7 +115,7 @@ Full source list and a worked example of why the confidence tiers matter live in
 
 **Colorado** is built almost entirely from USA BMX's public track registry and race-results database (addresses, coordinates, districts, and the first and last sanctioned race dates), plus each track's own page and a few news items. It covers every Colorado track that ever held a sanctioned race since the early 2000s; the state's 1970s–90s tracks and any track that never sanctioned are not yet researched. A track with sanctioned racing in the last few months is Active; one marked inactive with no sanctioned racing for ten years or more is Closed (sanctioned racing ended, not necessarily the track); anything between is Unconfirmed. Registry placeholder records with no address and no races were left out.
 
-This is a first-pass compilation, not a registry. California has had well over 300 BMX tracks come and go since 1969; most left almost no durable record. Roughly a third of the currently-listed tracks rest on that single 2010–11 directory and haven't been individually reconfirmed — the single highest-value next step for this dataset.
+This is a first-pass compilation, not a registry. California has had well over 300 BMX tracks come and go since 1969; most left almost no durable record. A December 2026 recheck confirmed 26 California tracks racing, but about two dozen still rest on that single 2010–11 directory and haven't been individually reconfirmed — the single highest-value next step for this dataset.
 
 ---
 
@@ -129,7 +129,7 @@ This is a first-pass compilation, not a registry. California has had well over 3
 - Map markers are re-sized to the screen: the map is a fixed-width SVG that the browser shrinks on phones, so `scaleMarkers()` grows the dots (and their tap targets) back up on narrow screens. The Bay Area and LA Basin zoom buttons are the answer to the extra overlap in dense areas.
 - Layout: the header is sticky on tablets and desktops and scrolls away on phones; the tab bar sticks beneath it using a measured `--top-h` offset rather than a hard-coded number, so it can't end up hidden if the header changes height.
 - Embedding: a `#tab` in the URL opens that tab, and `#co/map` opens another state's tab (the default state needs no prefix, so older `#map` links keep working). This works on load and on `hashchange`. The main site's wrapper page can also send `{type:"pmr-hash", hash:"#map"}` by `postMessage`; only `postmillenniumrenaissance.com` origins are honoured. In a page we don't control (a Pinkbike post) neither route fires and the tool opens on its default tab.
-- The `<meta>` and Open Graph tags in `<head>` carry a static copy of the track count, because link previews don't run JavaScript. Update the "150" there (the combined count across all states) when it changes.
+- The `<meta>` and Open Graph tags in `<head>` carry a static copy of the track count, because link previews don't run JavaScript. Update the "157" there (the combined count across all states) when it changes.
 
 ## License / attribution
 

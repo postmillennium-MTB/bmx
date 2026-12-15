@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BMX Tracks in California and Colorado — Post Millennium Renaissance</title>
-<meta name="description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<meta name="description" content="An interactive atlas of 157 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta name="theme-color" content="#222427"><!-- no-JS fallback; syncThemeColor() keeps it in step with the chosen scheme -->
 
 <!-- Icons are the PMR antler mark, relative paths because this page is served from a
@@ -15,17 +15,17 @@
 <link rel="canonical" href="https://postmillennium-mtb.github.io/bmx/">
 
 <!-- Link-preview tags. These are a STATIC copy of the headline numbers: crawlers and chat
-     apps don't run JavaScript, so update the "150" in the description and og/twitter
+     apps don't run JavaScript, so update the "157" in the description and og/twitter
      descriptions below whenever the track count changes. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Post Millennium Renaissance">
 <meta property="og:title" content="BMX Tracks in California and Colorado — Post Millennium Renaissance">
-<meta property="og:description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<meta property="og:description" content="An interactive atlas of 157 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta property="og:url" content="https://postmillennium-mtb.github.io/bmx/">
 <meta property="og:image" content="https://postmillennium-mtb.github.io/bmx/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="BMX Tracks in California and Colorado — Post Millennium Renaissance">
-<meta name="twitter:description" content="An interactive atlas of 150 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
+<meta name="twitter:description" content="An interactive atlas of 157 BMX race tracks in California and Colorado — active, unconfirmed and closed — from the 1969 birthplace of the sport to today.">
 <meta name="twitter:image" content="https://postmillennium-mtb.github.io/bmx/apple-touch-icon.png">
 
 <!-- ==========================================================================
@@ -666,7 +666,7 @@ const STATUS_HELP = {
 
 const CONF = {
   verified:{label:"Verified", note:"Confirmed by a current (2024–2026) source: a live schedule, recent news coverage, or an active event listing."},
-  estimated:{label:"Estimated", note:"Carried from an archived ABA/NBL statewide directory dated circa 2010–11. A real lead, but not individually reconfirmed."},
+  estimated:{label:"Estimated", note:"Carried from an archived ABA/NBL statewide directory dated circa 2010–11, or from a listing printed at the time in a BMX magazine or local newspaper. A real lead, but not individually reconfirmed."},
   draft:{label:"Draft", note:"From rider recollection (forum threads) or a retrospective article rather than a primary source. Treat names and dates as approximate."}
 };
 
@@ -874,113 +874,144 @@ DATA.birthplace = {
    -------------------------------------------------------------------------- */
 DATA.tracks = [
   /* ---------- SAN DIEGO & IMPERIAL ---------- */
-  {state:"CA",n:"San Diego BMX",c:"San Diego (Kearny Mesa)",co:"San Diego",r:"sd",s:"active",lat:32.808,lon:-117.145,f:"Unknown",fy:null,w:"https://www.sandiegobmxtrack.com/",d:"CA02",sanction:"USA BMX",conf:"verified",
-   note:"3170 Armstrong St. Listed historically as Kearny Moto Park. One of two tracks left in San Diego County after Chula Vista closed."},
-  {state:"CA",n:"Cactus Park BMX",c:"Lakeside",co:"San Diego",r:"sd",s:"active",lat:32.857,lon:-116.922,f:"Operator since 1989",fy:null,w:"",d:"CA09",sanction:"USA BMX",conf:"verified",
-   note:"Owned and run by Vincent McCurdy since 1989."},
+  {state:"CA",n:"San Diego BMX",c:"San Diego (Kearny Mesa)",co:"San Diego",r:"sd",s:"active",lat:32.801213,lon:-117.170085,f:"Unknown",fy:null,w:"https://www.sandiegobmxtrack.com/",d:"CA02",sanction:"USA BMX",conf:"verified",
+   note:"3170 Armstrong St, inside Kearny Mesa Recreation Park. Listed historically as Kearny Moto Park, and described by the track as one of the oldest BMX tracks in the country. One of two tracks left in San Diego County after Chula Vista closed. USA BMX lists weekly racing and a state qualifier on February 6, 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Cactus Park BMX",c:"Lakeside",co:"San Diego",r:"sd",s:"unconfirmed",lat:32.871378,lon:-116.914841,f:"Operator since 1989",fy:null,w:"https://usabmx.com/tracks/1250/about",d:"CA09",sanction:"USA BMX",conf:"verified",
+   note:"10610 Ashwood St, next to the baseball fields. Owned and run by Vincent McCurdy since 1989. The newest dated USA BMX event found in the December 2026 recheck was a local race on August 26, 2024, so current racing was not reconfirmed. Pin from a USA BMX event page."},
   {state:"CA",n:"Chula Vista BMX",c:"Chula Vista",co:"San Diego",r:"sd",s:"closed",lat:32.628,lon:-116.945,f:"Added after the training center opened in 1995",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
    note:"At the Chula Vista Elite Athlete Training Center. Final race August 24, 2024; the operator cited facility costs. The separate Olympic-spec training track on the same campus remains."},
-  {state:"CA",n:"Imperial Valley BMX",c:"El Centro",co:"Imperial",r:"sd",s:"unconfirmed",lat:32.792,lon:-115.563,f:"Unknown",fy:null,w:"",d:"CA21",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Imperial Valley BMX",c:"El Centro",co:"Imperial",r:"sd",s:"active",lat:32.782201,lon:-115.689383,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-imperial-valley-bmx",d:"CA21",sanction:"USA BMX",conf:"verified",
+   note:"1750 Drew Rd, at Sunbeam Lake Park. USA BMX lists a race on December 14, 2026, Monday racing in January 2027, and a Gold Cup qualifier on February 20, 2027. Pin from the USA BMX track page."},
 
   /* ---------- INLAND EMPIRE ---------- */
-  {state:"CA",n:"Grand Prix BMX at SoCal Fair",c:"Perris",co:"Riverside",r:"ie",s:"active",lat:33.787,lon:-117.205,f:"Racing by the late 1990s",fy:null,w:"https://www.usabmx.com/tracks/1946/about",d:"CA24",sanction:"USA BMX",conf:"verified",
-   note:"18700 Lake Perris Dr. Formerly Lake Perris BMX, which hosted a 401-moto ABA national in 1998 — the largest ABA national to that date. Operator changed hands from the Redman family in 2025. USA BMX lists Saturday racing and Monday-night open practice through at least late November 2026."},
+  {state:"CA",n:"Grand Prix BMX at SoCal Fair",c:"Perris",co:"Riverside",r:"ie",s:"active",lat:33.852865,lon:-117.201397,f:"Racing by the late 1990s",fy:null,w:"https://www.usabmx.com/tracks/1946/about",d:"CA24",sanction:"USA BMX",conf:"verified",
+   note:"18700 Lake Perris Dr. Formerly Lake Perris BMX, which hosted a 401-moto ABA national in 1998 — the largest ABA national to that date. Operator changed hands from the Redman family in 2025. USA BMX lists practices and clinics through late December 2026, and the track hosts the USA BMX Golden State Nationals on March 19–21, 2027. Pin from the USA BMX track page."},
   {state:"CA",n:"Orange Show BMX",c:"San Bernardino",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.086,lon:-117.288,f:"Unknown",fy:null,w:"",d:"CA16",sanction:"ABA (2010–11 listing)",conf:"estimated",note:"At the National Orange Show grounds."},
-  {state:"CA",n:"Cutting Edge BMX",c:"Ontario",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.063,lon:-117.651,f:"Unknown",fy:null,w:"",d:"CA13",sanction:"ABA (2010–11 listing)",conf:"estimated",note:"Historically the \u201cCutting Edge Nationals\u201d track."},
-  {state:"CA",n:"Coyote BMX",c:"Yucca Valley",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.114,lon:-116.432,f:"Unknown",fy:null,w:"",d:"CA23",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"Hesperia BMX Park",c:"Hesperia",co:"San Bernardino",r:"ie",s:"active",lat:34.417,lon:-117.310,f:"Racing as High Desert BMX by the late 1970s",fy:null,w:"",d:"CA01",sanction:"USA BMX",conf:"verified",
-   note:"17427 Live Oak St. Monday and Thursday night racing, with 2026 dates listed by USA BMX. Riders identify this as the former High Desert BMX — a track often misattributed to Barstow."},
-  {state:"CA",n:"Horsemen's BMX",c:"Apple Valley",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.501,lon:-117.186,f:"Unknown",fy:null,w:"",d:"CA01",sanction:"ABA (2010–11 listing)",conf:"estimated",note:"At Horsemen's Center Park."},
-  {state:"CA",n:"Palm Springs BMX",c:"Cathedral City",co:"Riverside",r:"ie",s:"unconfirmed",lat:33.780,lon:-116.465,f:"Unknown",fy:null,w:"",d:"CA23",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"X Roads BMX",c:"Lucerne Valley",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.443,lon:-116.971,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Cutting Edge BMX",c:"Ontario",co:"San Bernardino",r:"ie",s:"closed",lat:34.063,lon:-117.651,f:"Closed c. 2008",fy:null,w:"",d:"CA13",sanction:"ABA (2010–11 listing)",conf:"estimated",
+   note:"On Fourth Street near Guasti Regional Park. Historically the “Cutting Edge Nationals” track. A 2015 local blog post says it closed around 2008, when the county reportedly wanted the land to expand the park; that sits awkwardly with its 2010–11 directory listing, which may have been stale."},
+  {state:"CA",n:"Yucca Valley BMX",c:"Yucca Valley",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.114,lon:-116.432,f:"Unknown",fy:null,w:"",d:"CA23",sanction:"ABA (2010–11 listing)",conf:"estimated",
+   note:"6989 Sage Ave, behind the Yucca Valley Community Center. Listed as Coyote BMX in 2010–11. The last USA BMX event found is a practice in March 2023; the previous operator stopped in August 2023 and the track sat vacant. The Town approved a lease to a new resident group (Yucca Valley BMX) from July 1, 2026, per Z107.7 FM, but no 2026 race dates were found. Pin not rechecked."},
+  {state:"CA",n:"Hesperia BMX Park",c:"Hesperia",co:"San Bernardino",r:"ie",s:"active",lat:34.425295,lon:-117.283209,f:"Racing as High Desert BMX by the late 1970s",fy:null,w:"https://www.usabmx.com/tracks/ca-hd-bmx",d:"CA01",sanction:"USA BMX",conf:"verified",
+   note:"17427 Live Oak St. USA BMX now lists the track as HD BMX, with local races posted through December 14, 2026. Riders identify this as the former High Desert BMX — a track often misattributed to Barstow. Pin from the USA BMX track page."},
+  {state:"CA",n:"Apple Valley BMX Moto Park",c:"Apple Valley",co:"San Bernardino",r:"ie",s:"active",lat:34.484796,lon:-117.130651,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-apple-valley-bmx-moto-park",d:"CA01",sanction:"USA BMX",conf:"verified",
+   note:"24320 Highway 18, at the Town of Apple Valley's Horsemen's Center, rebuilt under a new operator. Listed as Horsemen's BMX in 2010–11. USA BMX lists a local race on December 15, 2026 and a Gold Cup qualifier in May 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Palm Springs BMX",c:"Cathedral City",co:"Riverside",r:"ie",s:"closed",lat:33.78,lon:-116.465,f:"Closed December 2017",fy:null,w:"",d:"CA23",sanction:"ABA (2010–11 listing)",conf:"estimated",
+   note:"67625 Canyon Plaza. Closed in December 2017 after more than 20 years of racing, per the track's own announcement as quoted by Riverside and Beyond."},
+  {state:"CA",n:"X Roads BMX",c:"Lucerne Valley",co:"San Bernardino",r:"ie",s:"unconfirmed",lat:34.443,lon:-116.971,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
+   note:"Possibly the same site as Stars and Stripes BMX, the county's track at 33187 Highway 247, which came under new management in late 2020; its last USA BMX event found is July 1, 2023. That the two are one track is inferred, not stated by any source."},
+  {state:"CA",n:"Yucaipa BMX",c:"Yucaipa",co:"San Bernardino",r:"ie",s:"active",lat:34.0361666,lon:-117.0900966,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-yucaipa-bmx",d:"",sanction:"USA BMX",conf:"verified",
+   note:"32750 Thunderbird Way. Run by a volunteer nonprofit. USA BMX lists its final race of 2026 on December 15 and Sunday racing through January 2027. Pin from the USA BMX track page."},
 
   /* ---------- GREATER LA & ORANGE COUNTY ---------- */
   {state:"CA",n:"Palms Park BMX",c:"West Los Angeles (Palms)",co:"Los Angeles",r:"la",s:"closed",birthplace:true,lat:34.024,lon:-118.407,f:"First race July 10, 1969",fy:1969,w:"",d:"",sanction:"Pre-sanctioning / informal",conf:"verified",
    note:"The birthplace of BMX. Ran 1969–1984 under Ron Mackler, then roughly twenty more years under Rich Lee. Nothing remains on site."},
-  {state:"CA",n:"Bellflower BMX",c:"Bellflower",co:"Los Angeles",r:"la",s:"active",lat:33.888,lon:-118.135,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-bellflower-bmx",d:"CA22",sanction:"USA BMX",conf:"verified",
-   note:"9030 Somerset Blvd. Local races on Monday and Friday nights with Wednesday practice; USA BMX lists dates through at least November 20, 2026."},
+  {state:"CA",n:"Bellflower BMX",c:"Bellflower",co:"Los Angeles",r:"la",s:"active",lat:33.893284,lon:-118.138658,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-bellflower-bmx",d:"CA22",sanction:"USA BMX",conf:"verified",
+   note:"9030 Somerset Blvd. Local races on Monday and Friday nights with Wednesday practice; USA BMX lists dates into January 2027."},
   {state:"CA",n:"Industry Hills Expo Center",c:"City of Industry",co:"Los Angeles",r:"la",s:"active",national:true,lat:34.019,lon:-117.925,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"Hosts the So Cal Nationals, the opening round of the USA BMX national series. A temporary national-event build rather than a weekly local track."},
-  {state:"CA",n:"Lancaster BMX",c:"Lancaster",co:"Los Angeles",r:"la",s:"active",lat:34.719,lon:-118.176,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-lancaster-bmx/about",d:"CA17",sanction:"USA BMX",conf:"verified",
-   note:"2551 W Avenue H. Saturday morning racing and practice, with dates listed into December 2026 on USA BMX. Appears as Antelope Valley BMX in the 2010–11 directory (district CA17); assumed to be the same track."},
-  {state:"CA",n:"Sycamore BMX",c:"Simi Valley",co:"Ventura",r:"la",s:"unconfirmed",lat:34.266,lon:-118.720,f:"Unknown",fy:null,w:"",d:"CA07",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
+   note:"16200 Temple Ave. Hosts the USA BMX SoCal Nationals (the fifth national stop in 2026; next on February 26–28, 2027). A temporary national-event build rather than a weekly local track. Pin not rechecked."},
+  {state:"CA",n:"Lancaster BMX",c:"Lancaster",co:"Los Angeles",r:"la",s:"active",lat:34.725563,lon:-118.172556,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-lancaster-bmx/about",d:"CA17",sanction:"USA BMX",conf:"verified",
+   note:"2551 W Avenue H. Saturday morning racing and practice every week through December 12, 2026, per USA BMX results. Appears as Antelope Valley BMX in the 2010–11 directory (district CA17); assumed to be the same track."},
+  {state:"CA",n:"Sycamore BMX",c:"Simi Valley",co:"Ventura",r:"la",s:"closed",lat:34.266,lon:-118.72,f:"Closed February 2019",fy:null,w:"",d:"CA07",sanction:"ABA (2010–11 listing)",conf:"estimated",
+   note:"1692 Sycamore Dr. Closed in February 2019; apartments now stand on the site, per Conejo Valley Guide."},
   {state:"CA",n:"Orange Y BMX",c:"Orange",co:"Orange",r:"la",s:"closed",lat:33.797,lon:-117.848,f:"Founded 1976",fy:1976,w:"",d:"CA14",sanction:"ABA / USA BMX",conf:"verified",
    note:"\u201cThe World Famous Y.\u201d Hosted the California state finals thirty years running and was among the highest rider-count tracks in the country. Closed August 28, 2016 over a YMCA lease dispute; the land was sold in 2019. Orange County has had no sanctioned track since; a new USA BMX track, Saddleback BMX, was approved at Irvine Lake in June 2026 but is not yet built."},
   {state:"CA",n:"Saddleback BMX",c:"Silverado (Irvine Lake)",co:"Orange",r:"la",s:"building",lat:33.778,lon:-117.718,f:"Approved June 2026",fy:null,w:"https://socalbmx.org/current-projects",d:"",sanction:"USA BMX (planned)",conf:"verified",
    note:"At the Irvine Lake Recreational Area, in the shadow of the former Saddleback Motocross Park, where some of the earliest BMX races were held. Approved unanimously by the Orange County Board of Supervisors on June 23, 2026. SoCal BMX, a 501(c)(3) nonprofit, is leading development with a $250,000 fundraising goal. Its October 10, 2026 project update says it is still raising money for fencing, track building, a starting gate, storage containers, registration and concessions, shade structures and bleachers; not yet built or racing. USA BMX describes it as bringing a sanctioned track back to Orange County. The map pin is the lake's centre, not the track site."},
-  {state:"CA",n:"B.U.M.S. track",c:"Long Beach (7th & Lew)",co:"Los Angeles",r:"la",s:"closed",lat:33.786,lon:-118.152,f:"c. 1970",fy:1970,w:"",d:"",sanction:"B.U.M.S.",conf:"draft",
-   note:"A dirt lot on the corner of 7th and Lew that became the Bicycle United Motocross Society — the first BMX sanctioning body of any kind, California-only. Scot Breithaupt, then 13, offered 35 kids a race if they each chipped in a quarter. 150 turned up the following week."},
-  {state:"CA",n:"Escape Country",c:"Trabuco Canyon",co:"Orange",r:"la",s:"closed",lat:33.660,lon:-117.590,f:"Early 1970s",fy:1972,w:"",d:"",sanction:"Independent",conf:"draft",
-   note:"One of four tracks listed in the first issue of BMX Action magazine."},
-  {state:"CA",n:"Dominguez Park",c:"Carson",co:"Los Angeles",r:"la",s:"closed",lat:33.865,lon:-118.245,f:"Early 1970s",fy:1972,w:"",d:"",sanction:"Independent",conf:"draft",
-   note:"Also among the four tracks in BMX Action's first issue."},
+  {state:"CA",n:"Whittier Narrows BMX",c:"South El Monte",co:"Los Angeles",r:"la",s:"active",lat:34.047188,lon:-118.069146,f:"Unknown",fy:null,w:"https://usabmx.com/tracks/1202/about",d:"",sanction:"USA BMX",conf:"verified",
+   note:"1601 N Rosemead Blvd, in the Whittier Narrows Recreation Area. USA BMX lists practice on December 16, 2026 and Thursday and Saturday racing in January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"B.U.M.S. track",c:"Long Beach (7th & Bellflower)",co:"Los Angeles",r:"la",s:"closed",lat:33.786,lon:-118.152,f:"November 14, 1970",fy:1970,w:"",d:"",sanction:"B.U.M.S.",conf:"estimated",
+   note:"A dirt lot on the corner of 7th St and Bellflower Blvd that became the Bicycle United Motocross Society — the first BMX sanctioning body of any kind, California-only. Scot Breithaupt, then 13, offered 35 kids a race if they each chipped in a quarter. 150 turned up the following week. The location and the November 14, 1970 first race come from Super BMX (1981) as cited by Wikipedia and the Signal Tribune (2010). Map pin is approximate."},
+  {state:"CA",n:"Escape Country",c:"Rancho Santa Margarita (Trabuco Canyon area)",co:"Orange",r:"la",s:"closed",lat:33.66,lon:-117.59,f:"Listed June 1973",fy:1973,w:"",d:"",sanction:"Independent",conf:"estimated",
+   note:"Also known as Robinson Ranch. One of four tracks listed in the first issue of Bicycle Motocross magazine (June 1973), per University of BMX."},
+  {state:"CA",n:"Dominguez Park",c:"Carson",co:"Los Angeles",r:"la",s:"closed",lat:33.865,lon:-118.245,f:"Listed June 1973",fy:1973,w:"",d:"",sanction:"Independent",conf:"estimated",
+   note:"Also among the four tracks in the first issue of Bicycle Motocross magazine (June 1973). The Carson location is not confirmed."},
   {state:"CA",n:"Malibu Canyon",c:"Malibu",co:"Los Angeles",r:"la",s:"closed",lat:34.070,lon:-118.700,f:"Early 1970s",fy:1973,w:"",d:"",sanction:"Independent",conf:"draft",note:"Named in retrospectives of the earliest California tracks."},
   {state:"CA",n:"Redondo Beach track",c:"Redondo Beach",co:"Los Angeles",r:"la",s:"closed",lat:33.850,lon:-118.390,f:"Early 1970s",fy:1973,w:"",d:"",sanction:"Independent",conf:"draft",note:"Named in retrospectives of the earliest California tracks."},
-  {state:"CA",n:"Ascot Park BMX",c:"Gardena",co:"Los Angeles",r:"la",s:"closed",lat:33.888,lon:-118.278,f:"1970s–80s",fy:1978,w:"",d:"",sanction:"ABA / NBL era",conf:"draft",note:"Remembered as one of the era's biggest SoCal tracks. Rider recollection only."},
+  {state:"CA",n:"Ascot Park BMX",c:"Gardena",co:"Los Angeles",r:"la",s:"closed",lat:33.8644,lon:-118.2892,f:"1970s–80s",fy:1978,w:"",d:"",sanction:"ABA / NBL era",conf:"draft",
+   note:"Remembered as one of the era's biggest SoCal tracks. Rider recollection only. The Ascot Park speedway ran from 1957 to 1990; the pin is the speedway's location per Wikipedia."},
   {state:"CA",n:"Alpine BMX",c:"Torrance",co:"Los Angeles",r:"la",s:"closed",lat:33.836,lon:-118.341,f:"1970s–80s",fy:1979,w:"",d:"",sanction:"ABA",conf:"draft",note:"Rider recollection only."},
 
   /* ---------- CENTRAL COAST ---------- */
-  {state:"CA",n:"Manzanita Park BMX",c:"Prunedale / Salinas",co:"Monterey",r:"cc",s:"active",lat:36.783,lon:-121.700,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"17100 Castroville Blvd. Anchor track on the NorCal 4-Star Series, on the 2026 schedule twice."},
-  {state:"CA",n:"Santa Barbara BMX",c:"Santa Barbara",co:"Santa Barbara",r:"cc",s:"unconfirmed",lat:34.437,lon:-119.784,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"Atascadero BMX",c:"Atascadero",co:"San Luis Obispo",r:"cc",s:"unconfirmed",lat:35.489,lon:-120.671,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Manzanita Park BMX",c:"Prunedale",co:"Monterey",r:"cc",s:"active",lat:36.799011,lon:-121.681631,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-manzanita-park-bmx",d:"CA08",sanction:"USA BMX",conf:"verified",
+   note:"17100 Castroville Blvd. On the 2026 Golden State BMX 4 Star Series (June and August weekends), with Sunday racing listed by USA BMX into February 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Elings Park BMX Raceway",c:"Santa Barbara",co:"Santa Barbara",r:"cc",s:"unconfirmed",lat:34.414221,lon:-119.738123,f:"Unknown",fy:null,w:"https://elingspark.org/bmx-cycling",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
+   note:"1298 Las Positas Rd, run by the nonprofit Elings Park Foundation. The first Santa Barbara track was at Earl Warren Showgrounds and moved here in 1996. The park advertises open practice on Sundays with USA BMX membership required; the last USA BMX race found is April 2019. Pin from a USA BMX event page."},
+  {state:"CA",n:"Atascadero BMX",c:"Atascadero",co:"San Luis Obispo",r:"cc",s:"unconfirmed",lat:35.489,lon:-120.671,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
+   note:"Atascadero's City Council backed a track on a water company parcel on Sycamore Rd in November 2007, aiming to open in spring 2008, per New Times SLO. Whether it opened there, and its later fate, were not found."},
 
   /* ---------- SAN JOAQUIN VALLEY ---------- */
-  {state:"CA",n:"Metro BMX",c:"Bakersfield",co:"Kern",r:"sjv",s:"active",national:true,lat:35.373,lon:-119.018,f:"Unknown",fy:null,w:"",d:"CA06",sanction:"USA BMX",conf:"verified",
-   note:"Hosts the Golden State Nationals — a stop on the USA BMX national series. Known for the rail line and water tower framing the third turn."},
-  {state:"CA",n:"Airtime BMX",c:"Reedley",co:"Fresno",r:"sjv",s:"active",lat:36.615,lon:-119.470,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"18862 American Ave. Hosts multiple NorCal 4-Star Series weekends and the Dorsey Cup."},
+  {state:"CA",n:"Metro BMX",c:"Bakersfield",co:"Kern",r:"sjv",s:"active",national:true,lat:35.393467,lon:-119.023497,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-metro-bmx",d:"CA06",sanction:"USA BMX",conf:"verified",
+   note:"3805 Chester Ave, behind Sam Lynn Ballpark. Hosted the USA BMX Golden State Nationals in 2025 and May 2026, and is scheduled to host the Fall Nationals on October 29–31, 2027. Known for the rail line and water tower framing the third turn. Pin from the USA BMX track page."},
+  {state:"CA",n:"Air Time BMX",c:"Reedley",co:"Fresno",r:"sjv",s:"active",lat:36.66298,lon:-119.450634,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-air-time-bmx/about",d:"",sanction:"USA BMX",conf:"verified",
+   note:"5051 S Frankwood Ave, per USA BMX. Hosted two Golden State BMX 4 Star Series weekends in 2026, with events listed into January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Woodward Park BMX",c:"Fresno",co:"Fresno",r:"sjv",s:"active",lat:36.867468,lon:-119.790074,f:"c. 2009",fy:2009,w:"https://www.usabmx.com/tracks/ca-woodward-park-bmx",d:"CA10",sanction:"USA BMX",conf:"verified",
+   note:"7775 N Friant Rd, a City of Fresno program at Woodward Park. Reopened in January 2026 for its 17th anniversary, per ABC30; races Thursdays and Sundays with a winter break, with local races posted through November 2026 and scheduled from January 31, 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Spreckels Park BMX",c:"Manteca",co:"San Joaquin",r:"sjv",s:"active",lat:37.786784,lon:-121.200646,f:"ABA era",fy:null,w:"https://usabmx.com/tracks/1770/pages/24",d:"",sanction:"USA BMX (formerly ABA)",conf:"verified",
+   note:"941 Spreckels Ave, built by the City of Manteca with the ABA and a local race team. Races posted through December 13, 2026, with a state qualifier and a Gold Cup qualifier on May 1–2, 2027. Not the same as the older Manteca BMX remembered by riders. Pin from the USA BMX track page."},
   {state:"CA",n:"Bakersfield BMX",c:"Bakersfield",co:"Kern",r:"sjv",s:"unconfirmed",lat:35.400,lon:-118.985,f:"Unknown",fy:null,w:"",d:"CA06",sanction:"ABA (2010–11 listing)",conf:"estimated",
    note:"A second Kern County track listed separately from Metro BMX. Current status unresolved."},
   {state:"CA",n:"Atwater PAL BMX",c:"Atwater",co:"Merced",r:"sjv",s:"unconfirmed",lat:37.348,lon:-120.609,f:"Unknown",fy:null,w:"",d:"CA25",sanction:"ABA (2010–11 listing)",conf:"estimated",note:"Run through the Police Activities League."},
-  {state:"CA",n:"Hanford BMX",c:"Hanford",co:"Kings",r:"sjv",s:"unconfirmed",lat:36.327,lon:-119.646,f:"Unknown",fy:null,w:"",d:"CA05",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"Lemoore Action Park BMX",c:"Lemoore",co:"Kings",r:"sjv",s:"unconfirmed",lat:36.301,lon:-119.783,f:"Unknown",fy:null,w:"",d:"CA05",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Hanford BMX",c:"Hanford",co:"Kings",r:"sjv",s:"active",lat:36.320796,lon:-119.641263,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-hanford-bmx/about",d:"CA05",sanction:"USA BMX",conf:"verified",
+   note:"501 S Brown St. USA BMX lists Wednesday racing from January 6, 2027 and a state qualifier on February 7, 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Lemoore BMX Raceway",c:"Lemoore",co:"Kings",r:"sjv",s:"active",lat:36.267475,lon:-119.803658,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-lemoore-bmx-raceway/about",d:"CA05",sanction:"USA BMX",conf:"verified",
+   note:"1750 CA-41, run by a nonprofit. USA BMX lists Monday racing from January 4, 2027, a state qualifier on February 6, 2027, and the Southwest Gold Cup Finals here on September 17–19, 2027. Listed as Lemoore Action Park BMX in 2010–11. Pin from the USA BMX track page."},
   {state:"CA",n:"Tulare BMX",c:"Tulare",co:"Tulare",r:"sjv",s:"unconfirmed",lat:36.207,lon:-119.347,f:"Unknown",fy:null,w:"",d:"CA05",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"Madtown BMX",c:"Madera",co:"Madera",r:"sjv",s:"unconfirmed",lat:36.961,lon:-120.061,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Madtown BMX",c:"Madera",co:"Madera",r:"sjv",s:"unconfirmed",lat:36.961,lon:-120.061,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
+   note:"Not the MadTown BMX in Wisconsin that USA BMX lists. The City of Madera's park amenities page lists no BMX track at any park (December 2026), which leans toward closed, but no closure report was found."},
   {state:"CA",n:"Orange Cove Ultimate BMX",c:"Orange Cove",co:"Fresno",r:"sjv",s:"unconfirmed",lat:36.624,lon:-119.314,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:"Run through the city."},
   {state:"CA",n:"Monster BMX",c:"Taft",co:"Kern",r:"sjv",s:"unconfirmed",lat:35.142,lon:-119.457,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
   {state:"CA",n:"KV Bike Park",c:"Kernville",co:"Kern",r:"sjv",s:"unconfirmed",lat:35.755,lon:-118.425,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",note:""},
 
   /* ---------- SACRAMENTO VALLEY & FOOTHILLS ---------- */
-  {state:"CA",n:"Elkhorn BMX",c:"Rio Linda",co:"Sacramento",r:"sac",s:"active",lat:38.684,lon:-121.451,f:"Unknown",fy:null,w:"",d:"CA26",sanction:"USA BMX",conf:"verified",note:"848 Elkhorn Blvd. On the NorCal 4-Star Series schedule."},
-  {state:"CA",n:"Frogtown BMX",c:"Angels Camp",co:"Calaveras",r:"sac",s:"active",lat:38.070,lon:-120.545,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"245 Gunclub Rd, at the Calaveras County Fairgrounds. Not present in the 2010–11 directory, so likely a newer or revived track."},
+  {state:"CA",n:"Elkhorn BMX",c:"Rio Linda",co:"Sacramento",r:"sac",s:"active",lat:38.682616,lon:-121.446927,f:"Operating over 25 years",fy:null,w:"https://www.usabmx.com/tracks/ca-elkhorn-bmx/about",d:"CA26",sanction:"USA BMX",conf:"verified",
+   note:"848 Elkhorn Blvd. A volunteer-run nonprofit; USA BMX describes it as operating for over 25 years and lists events into January 2027."},
+  {state:"CA",n:"Frogtown BMX",c:"Angels Camp",co:"Calaveras",r:"sac",s:"active",lat:38.07,lon:-120.545,f:"Original downhill 1977; revived 2021",fy:1977,w:"",d:"",sanction:"USA BMX",conf:"verified",
+   note:"245 Gunclub Rd, at the Calaveras County Fairgrounds. An annual event track, not a weekly one: the Frogtown Classic BMX Days (most recently September 10–13, 2026) races vintage and modern BMX on the original 1977 downhill, first built when UBR ran here from 1977. Revived in 2021, and a stop on the 2026 Golden State BMX 4 Star Series."},
   {state:"CA",n:"Silver Dollar BMX (new site)",c:"Chico",co:"Butte",r:"sac",s:"building",lat:39.795,lon:-121.855,f:"Under construction since 2023",fy:null,w:"https://silverdollarbmx.com/",d:"CA12",sanction:"USA BMX",conf:"verified",
    note:"Replacement track near Chico Municipal Airport. Volunteers were still building as of late 2025. The club's Facebook page shows it still working to rebuild after setbacks in 2025, and a November 2026 search found no opening announcement or race schedule."},
   {state:"CA",n:"Silver Dollar BMX (original)",c:"Chico",co:"Butte",r:"sac",s:"closed",lat:39.720,lon:-121.827,f:"Nonprofit founded 2000",fy:2000,w:"https://silverdollarbmx.com/",d:"CA12",sanction:"USA BMX",conf:"verified",
    note:"Held a 30-year no-cost city lease beside the Silver Dollar Fairgrounds. The city reclaimed the site in 2021 for emergency housing following Warren v. City of Chico; the track closed that November."},
-  {state:"CA",n:"Oak Creek BMX",c:"Roseville",co:"Placer",r:"sac",s:"active",national:true,lat:38.747,lon:-121.293,f:"Unknown",fy:null,w:"https://www.oakcreekbmx.org/",d:"CA11",sanction:"USA BMX",conf:"verified",
-   note:"648 Riverside Ave. Wednesday night racing and Thursday practice, volunteer-run, with 2026 dates published. Hosted the USA BMX Nor-Cal Nationals in 2024 — roughly 4,000 attendees and an estimated $1.5 million in local spending."},
+  {state:"CA",n:"Oak Creek BMX",c:"Roseville",co:"Placer",r:"sac",s:"active",national:true,lat:38.734528,lon:-121.291063,f:"Unknown",fy:null,w:"https://www.oakcreekbmx.org/",d:"CA11",sanction:"USA BMX",conf:"verified",
+   note:"648 Riverside Ave. Wednesday night racing and Thursday practice, volunteer-run, with racing through December 2026 and events listed for January 2027. Hosted the USA BMX Nor-Cal Nationals in 2024 — roughly 4,000 attendees and an estimated $1.5 million in local spending. Pin from the USA BMX track page."},
   {state:"CA",n:"Riverfront BMX",c:"Marysville",co:"Yuba",r:"sac",s:"unconfirmed",lat:39.146,lon:-121.591,f:"Unknown",fy:null,w:"",d:"CA12",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
   {state:"CA",n:"Patterson BMX",c:"Patterson",co:"Stanislaus",r:"sac",s:"unconfirmed",lat:37.472,lon:-121.130,f:"Unknown",fy:null,w:"",d:"CA10",sanction:"ABA + NBL (dual listing)",conf:"estimated",
    note:"One of very few California tracks that appeared under both sanctioning bodies in the same directory."},
-  {state:"CA",n:"Kings BMX Raceway",c:"Modesto",co:"Stanislaus",r:"sac",s:"closed",lat:37.639,lon:-120.997,f:"1976",fy:1976,w:"",d:"",sanction:"NBA, then UBR",conf:"draft",
-   note:"Became the first track of the United Bicycle Racers when John Valdez founded that sanction in Modesto in 1977."},
+  {state:"CA",n:"King's BMX Raceway",c:"Modesto",co:"Stanislaus",r:"sac",s:"closed",lat:37.639,lon:-120.997,f:"By 1977",fy:1977,w:"",d:"",sanction:"NBA, then UBR",conf:"estimated",
+   note:"Became the first track of the United Bicycle Racers when John Valdez founded that sanction in Modesto in May 1977 (Bicycle Motocross News, June 1977, as cited by Wikipedia)."},
   {state:"CA",n:"Sacramento Raceway BMX",c:"Sacramento",co:"Sacramento",r:"sac",s:"closed",lat:38.505,lon:-121.290,f:"1975",fy:1975,w:"",d:"",sanction:"Early sanctioning",conf:"draft",
    note:"Rider recollection describes a first race in May 1975 with a rubber-band start and 30 riders over two laps."},
 
   /* ---------- SAN FRANCISCO BAY AREA ---------- */
-  {state:"CA",n:"North Bay BMX",c:"Napa",co:"Napa",r:"bay",s:"active",lat:38.297,lon:-122.286,f:"Unknown",fy:null,w:"",d:"CA04",sanction:"USA BMX",conf:"verified",note:"Two weekends on the 2026 NorCal 4-Star Series schedule."},
-  {state:"CA",n:"Morgan Hill BMX",c:"Morgan Hill",co:"Santa Clara",r:"bay",s:"active",lat:37.130,lon:-121.654,f:"Unknown",fy:null,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"On the 2026 NorCal 4-Star Series schedule with a date still to be announced. Absent from the 2010–11 directory."},
+  {state:"CA",n:"North Bay BMX",c:"Napa",co:"Napa",r:"bay",s:"active",lat:38.262163,lon:-122.281512,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-north-bay-bmx",d:"CA04",sanction:"USA BMX",conf:"verified",
+   note:"3291 Streblow Dr. Hosted three Golden State BMX 4 Star Series dates in September 2026 and the Linda Dorsey Memorial Race in October 2026, with Saturday racing listed for January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Morgan Hill BMX",c:"Morgan Hill",co:"Santa Clara",r:"bay",s:"building",lat:37.1079637,lon:-121.6338377,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-morgan-hill-bmx",d:"",sanction:"USA BMX",conf:"verified",
+   note:"15510 Butterfield Blvd. A permanent USA BMX track at Butterfield Park broke ground in October 2026 and is expected to open in early 2027, per San José Spotlight (November 2026), which says Morgan Hill riders have no local track today. USA BMX lists two local races here in September 2026; where those ran is unclear. Pin from the USA BMX track page."},
   {state:"CA",n:"Livermore BMX",c:"Livermore",co:"Alameda",r:"bay",s:"unconfirmed",lat:37.694,lon:-121.718,f:"Unknown",fy:null,w:"https://www.larpd.org/bmx-park-at-bill-payne",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
-   note:"Run through the Livermore Area Recreation and Park District. The district's own page places its BMX course at William J. (Bill) Payne Sports Park, Patterson Pass Rd at S. Vasco Rd, open sunrise to sunset, with no sanction, schedule or racing program mentioned — it may be a public course rather than a race track, and whether it is the track listed in 2010–11 is not established. Appears in two independent directories."},
+   note:"Run through the Livermore Area Recreation and Park District. The district's BMX course is at Bill Payne Sports Park (5800 Patterson Pass Rd), open sunrise to sunset as a free public course with no racing program. An older course at Sunken Gardens Park is being replaced by a pump track. Whether either is the track listed in 2010–11 is not established."},
   {state:"CA",n:"San Ramon BMX",c:"San Ramon",co:"Contra Costa",r:"bay",s:"unconfirmed",lat:37.766,lon:-121.978,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"estimated",
-   note:"Bollinger Canyon Rd at San Ramon Valley Blvd. Appears in two independent directories."},
+   note:"A free public BMX track at Memorial Park, Bollinger Canyon Rd near San Ramon Valley Blvd, open dawn to dusk per the City of San Ramon; no racing or sanction is mentioned. Whether it is the track listed in 2010–11 is not established."},
   {state:"CA",n:"Santa Clara PAL BMX",c:"Santa Clara",co:"Santa Clara",r:"bay",s:"unconfirmed",lat:37.354,lon:-121.955,f:"Unknown",fy:null,w:"",d:"CA08",sanction:"USA BMX until 2022 (sanction revoked)",conf:"estimated",
-   note:"Run through the Santa Clara Police Activities League (PAL). Ranked No. 1 in the country by USA BMX two years running as of 2019. USA BMX revoked the sanction in 2022 after PAL replaced the volunteer operators, and the track reopened for practice only. A follow-up in the Silicon Valley Voice (page dated March 2025) described its fate as still unknown; no evidence of a restored sanction was found. Whether it still operates is unresolved."},
+   note:"Run through the Santa Clara Police Activities League (PAL). Ranked No. 1 in the country by USA BMX two years running as of 2019. USA BMX revoked the sanction in 2022 after PAL replaced the volunteer operators. As of March 2025, per the Silicon Valley Voice, PAL still ran practice sessions with no sanction, and the track sits inside a planned development and will close when that phase is built. No later news was found."},
   {state:"CA",n:"CAA International Trails",c:"San Lorenzo",co:"Alameda",r:"bay",s:"unconfirmed",lat:37.681,lon:-122.124,f:"Unknown",fy:null,w:"",d:"",sanction:"NBL (2010–11 listing)",conf:"draft",note:"Listed in 2010–11; likely defunct."},
   {state:"CA",n:"Oakland Coliseum BMX",c:"Oakland",co:"Alameda",r:"bay",s:"closed",lat:37.751,lon:-122.200,f:"1974",fy:1974,w:"",d:"",sanction:"NBA",conf:"draft",note:"A parking-lot track, among the earliest NorCal race sites. Rider recollection only."},
 
   /* ---------- NORTH COAST & FAR NORTH ---------- */
-  {state:"CA",n:"Redwood Empire BMX",c:"Eureka",co:"Humboldt",r:"nc",s:"unconfirmed",lat:40.802,lon:-124.164,f:"Unknown",fy:null,w:"",d:"CA18",sanction:"ABA (2010–11 listing)",conf:"estimated",note:"The most remote track in the state directory."},
-  {state:"CA",n:"Boomtown BMX",c:"Redding / Summit City",co:"Shasta",r:"nc",s:"unconfirmed",lat:40.679,lon:-122.395,f:"Unknown",fy:null,w:"",d:"CA18",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
-  {state:"CA",n:"Rusty Bowl BMX",c:"Ukiah",co:"Mendocino",r:"nc",s:"unconfirmed",lat:39.150,lon:-123.208,f:"Unknown",fy:null,w:"",d:"CA15",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"Redwood Empire BMX",c:"Samoa",co:"Humboldt",r:"nc",s:"active",lat:40.81986,lon:-124.18695,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-redwood-empire-bmx",d:"CA18",sanction:"USA BMX",conf:"verified",
+   note:"201 Vance Ave, Samoa, on the peninsula across the bay from Eureka. USA BMX lists practice on December 16, 2026 and Friday and Sunday racing in January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Boomtown BMX",c:"Shasta Lake",co:"Shasta",r:"nc",s:"active",lat:40.689946,lon:-122.400533,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/ca-boomtown-bmx/about",d:"CA18",sanction:"USA BMX",conf:"verified",
+   note:"17760 Shasta Dam Blvd; USA BMX lists it as NorCal Boomtown BMX, with Wednesday, Friday and Sunday racing in January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"Rusty Bowl BMX",c:"Ukiah",co:"Mendocino",r:"nc",s:"active",lat:39.145967,lon:-123.182981,f:"1984",fy:1984,w:"https://www.usabmx.com/tracks/ca-rusty-bowl-bmx/about",d:"CA15",sanction:"USA BMX",conf:"verified",
+   note:"1281 E Gobbi St. A volunteer-run nonprofit that says it has raced since 1984, in a seasonal flood zone. USA BMX lists Friday and Sunday racing in January 2027. Pin from the USA BMX track page."},
+  {state:"CA",n:"McKinleyville BMX",c:"McKinleyville",co:"Humboldt",r:"nc",s:"active",lat:40.93470623,lon:-124.1078072,f:"Opened August 2026",fy:2026,w:"https://www.usabmx.com/tracks/ca-mckinleyville-bmx",d:"",sanction:"USA BMX",conf:"verified",
+   note:"1315 School Rd, in a McKinleyville Community Services District park. A new USA BMX-sanctioned track with a concrete start hill and ocean views, opened August 22, 2026, per Kym Kemp's Redheaded Blackbelt. Saturday racing posted weekly since November 2026. Pin from the USA BMX track page."},
+  {state:"CA",n:"Lake County BMX",c:"Lakeport",co:"Lake",r:"nc",s:"unconfirmed",lat:39.04306,lon:-122.91583,f:"Mid-1980s",fy:null,w:"",d:"",sanction:"ABA",conf:"estimated",
+   note:"An ABA-sanctioned club that began racing at the Lake County Fairgrounds more than 20 years before 2007 and was then looking for a temporary site until a new one at Westside Park was ready, per Lake County News (August 2007). Its later fate was not found. Pin is the town centre."},
 
   /* ---------- SIERRA NEVADA & EASTERN CALIFORNIA ---------- */
-  {state:"CA",n:"South Lake Tahoe BMX",c:"South Lake Tahoe",co:"El Dorado",r:"sierra",s:"unconfirmed",lat:38.940,lon:-119.977,f:"Unknown",fy:null,w:"",d:"CA18",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
+  {state:"CA",n:"South Lake Tahoe BMX",c:"South Lake Tahoe",co:"El Dorado",r:"sierra",s:"unconfirmed",lat:38.94,lon:-119.977,f:"Unknown",fy:null,w:"",d:"CA18",sanction:"ABA (2010–11 listing)",conf:"estimated",
+   note:"Lake Tahoe News reported South Lake Tahoe BMX racing between 2010 and 2016. Bijou Bike Park, built in 2015, includes a BMX track; no racing there in 2024–26 was found."},
   {state:"CA",n:"Truckee BMX",c:"Truckee",co:"Nevada",r:"sierra",s:"unconfirmed",lat:39.328,lon:-120.183,f:"Unknown",fy:null,w:"",d:"CA18",sanction:"ABA (2010–11 listing)",conf:"estimated",
-   note:"Distinct from the Truckee Bike Park pump track at Riverview Sports Park."},
+   note:"A BMX track at River View Sports Park, the same park as the Truckee pump track, per the Tahoe Weekly listing. No racing was found."},
   {state:"CA",n:"Mt. Thom BMX",c:"Bishop",co:"Inyo",r:"sierra",s:"unconfirmed",lat:37.364,lon:-118.395,f:"Unknown",fy:null,w:"",d:"CA05",sanction:"ABA (2010–11 listing)",conf:"estimated",note:""},
 
   /* ======================================================================
@@ -993,27 +1024,30 @@ DATA.tracks = [
      ====================================================================== */
 
   /* ---------- ACTIVE, PREVIOUSLY MISSED ---------- */
-  {state:"CA",n:"Santa Maria BMX",c:"Santa Maria",co:"Santa Barbara",r:"cc",s:"active",lat:34.965,lon:-120.415,f:"Opened 2008",fy:2008,w:"",d:"",sanction:"USA BMX",conf:"verified",
-   note:"At the Santa Maria Elks Lodge grounds, after years of failed siting attempts at Waller Park and the rodeo grounds. A longer, less technical layout aimed at novice and intermediate riders, with real restrooms and a full snack bar. Draws riders from as far as Paso Robles."},
-  {state:"CA",n:"Freedom Park BMX Raceway",c:"Camarillo",co:"Ventura",r:"la",s:"active",lat:34.213,lon:-119.094,f:"Park established 1976",fy:null,w:"https://freedomparkbmx.com",d:"",sanction:"USA BMX",conf:"verified",
-   note:"530 Convair St, in a Pleasant Valley Recreation & Park District facility near Camarillo Airport. Signature arena-style raceway with a brick start hill. Described as the longest continuously operating BMX track in west Ventura County."},
+  {state:"CA",n:"Santa Maria BMX",c:"Santa Maria",co:"Santa Barbara",r:"cc",s:"unconfirmed",lat:34.965,lon:-120.415,f:"Opened 2008",fy:2008,w:"",d:"",sanction:"USA BMX",conf:"verified",
+   note:"At the Santa Maria Elks Lodge grounds, after years of failed siting attempts at Waller Park and the rodeo grounds. A longer, less technical layout aimed at novice and intermediate riders, with real restrooms and a full snack bar. Draws riders from as far as Paso Robles. The Santa Maria Sun reported it still operating in January 2025; no 2026 race schedule was found in the December 2026 recheck."},
+  {state:"CA",n:"Freedom Park BMX Raceway",c:"Camarillo",co:"Ventura",r:"la",s:"active",lat:34.209065,lon:-119.087114,f:"Park established 1976",fy:null,w:"https://freedomparkbmx.com",d:"CA28",sanction:"USA BMX",conf:"verified",
+   note:"530 Convair St, in a Pleasant Valley Recreation & Park District facility near Camarillo Airport. Signature arena-style raceway with a brick start hill. Described as the longest continuously operating BMX track in west Ventura County. Racing runs through December 15, 2026 and resumes January 5, 2027."},
 
   /* ---------- HISTORIC: GREATER LA & ORANGE COUNTY ---------- */
   {state:"CA",n:"Yarnell Street",c:"Sylmar",co:"Los Angeles",r:"la",s:"closed",lat:34.307,lon:-118.443,f:"c. 1972",fy:1972,w:"",d:"",sanction:"NBA",conf:"draft",
    note:"Ernie Alexander's steep downhill course, where riders reportedly hit 40–45 mph — closer to a modern downhill mountain bike run than a groomed BMX track. Its popularity became close to a full-time job for Alexander, and led him to formalize the National Bicycle Association in 1973. Arguably the second most consequential track in California after Palms Park."},
-  {state:"CA",n:"Soledad Sands",c:"Santa Clarita (Soledad Canyon)",co:"Los Angeles",r:"la",s:"closed",lat:34.417,lon:-118.437,f:"Early 1970s",fy:1973,w:"",d:"",sanction:"NBA",conf:"draft",
-   note:"Another early Alexander downhill venue. The NBA was originally based in Soledad."},
-  {state:"CA",n:"Randall Ranch",c:"Location unconfirmed (LA area)",co:"Los Angeles",r:"la",s:"closed",lat:34.480,lon:-118.560,f:"Early 1970s",fy:1973,w:"",d:"",sanction:"NBA",conf:"draft",
-   note:"Named alongside Soledad Sands and Yarnell as one of Alexander's early downhill tracks. Exact location not established — the map pin is approximate and should not be trusted."},
-  {state:"CA",n:"Van Nuys Teen Center",c:"Van Nuys",co:"Los Angeles",r:"la",s:"closed",lat:34.187,lon:-118.449,f:"1970s",fy:1975,w:"",d:"",sanction:"NBA",conf:"draft",note:"Known to riders simply as the Teen Center."},
+  {state:"CA",n:"Soledad Sands",c:"Acton (Soledad Canyon)",co:"Los Angeles",r:"la",s:"closed",lat:34.44453,lon:-118.21268,f:"By 1973",fy:1973,w:"",d:"",sanction:"NBA",conf:"estimated",
+   note:"An early Ernie Alexander downhill at Soledad Sands Park, 4700 Crown Valley Rd, Acton. Wikipedia names it the NBA's first track. The park became a Thousand Trails campground around 1980; the pin is that campground."},
+  {state:"CA",n:"Randall Ranch",c:"Newhall (Santa Clarita)",co:"Los Angeles",r:"la",s:"closed",lat:34.38,lon:-118.53,f:"By 1975",fy:1975,w:"",d:"",sanction:"NBA",conf:"estimated",
+   note:"An Ernie Alexander downhill and the site of the NBA's first Grand National, November 23, 1975, per Wikipedia. The exact site in Newhall is not established; the pin is the town centre."},
+  {state:"CA",n:"Van Nuys Teen Center",c:"Van Nuys",co:"Los Angeles",r:"la",s:"closed",lat:34.187,lon:-118.449,f:"1970s",fy:1975,w:"",d:"",sanction:"NBA",conf:"draft",
+   note:"Known to riders simply as the Teen Center, with Friday-night flat-track racing. Possibly the Valley Youth Center track in Van Nuys named in Bicycle Motocross News in 1974; that is not confirmed."},
   {state:"CA",n:"Devonshire Downs",c:"Northridge",co:"Los Angeles",r:"la",s:"closed",lat:34.246,lon:-118.529,f:"1970s",fy:1975,w:"",d:"",sanction:"NBA era",conf:"draft",note:"A former fairgrounds site later absorbed by CSU Northridge."},
-  {state:"CA",n:"Azusa BMX (two tracks)",c:"Azusa",co:"Los Angeles",r:"la",s:"closed",lat:34.155,lon:-117.895,f:"Racing by 1983",fy:1983,w:"",d:"",sanction:"ABA and NBL",conf:"draft",
-   note:"Two separate tracks on Azusa Canyon Road — the southern one ABA, the northern one NBL. One of very few places in California where rival sanctions ran on the same road."},
+  {state:"CA",n:"Azusa BMX (two tracks)",c:"Azusa",co:"Los Angeles",r:"la",s:"closed",lat:34.155,lon:-117.895,f:"Racing by 1978",fy:1978,w:"",d:"",sanction:"ABA and NBL",conf:"estimated",
+   note:"Azusa hosted the ABA's first national in February 1978, per Wikipedia and the BMX News history timeline. Riders recall two separate tracks on Azusa Canyon Road — the southern one ABA, the northern one NBL; that detail is unconfirmed."},
   {state:"CA",n:"Gnarler Park",c:"Long Beach",co:"Los Angeles",r:"la",s:"closed",lat:33.798,lon:-118.167,f:"1970s",fy:1975,w:"",d:"",sanction:"Unknown",conf:"draft",
    note:"Remembered for a feature riders called Breithaupt Mountain. Whether this is a separate site from the B.U.M.S. lot is not established."},
+  {state:"CA",n:"Signal Hill BMX",c:"Signal Hill",co:"Los Angeles",r:"la",s:"closed",lat:33.79935,lon:-118.16558,f:"By 1974",fy:1974,w:"",d:"",sanction:"Independent",conf:"estimated",
+   note:"Listed in Bicycle Motocross News in August 1974, as cited by Wikipedia; Scot Breithaupt promoted races in Signal Hill from 1975 to 1977, per the Signal Tribune. Exact site unknown; the pin is the city centre."},
   {state:"CA",n:"Harbor City BMX",c:"Harbor City",co:"Los Angeles",r:"la",s:"closed",lat:33.799,lon:-118.297,f:"1970s–80s",fy:1978,w:"",d:"",sanction:"ABA",conf:"draft",note:"Remembered as sitting beneath a large bridge."},
-  {state:"CA",n:"Saddleback Park",c:"Orange (Irvine Lake area)",co:"Orange",r:"la",s:"closed",lat:33.770,lon:-117.680,f:"Early 1970s",fy:1972,w:"",d:"",sanction:"Independent",conf:"draft",
-   note:"A downhill course at the motocross park, named among the earliest tracks operating alongside Escape Country and Dominguez. See also Saddleback BMX, approved in 2026 in the shadow of the Saddleback Motocross Park."},
+  {state:"CA",n:"Saddleback Park",c:"Orange (Irvine Lake area)",co:"Orange",r:"la",s:"closed",lat:33.77,lon:-117.68,f:"Early 1970s",fy:1972,w:"",d:"",sanction:"Independent",conf:"estimated",
+   note:"A course at the Saddleback Park motocross park (1967–1984), which hosted the 1979 NBA Supernationals. Named among the earliest tracks operating alongside Escape Country and Dominguez. See also Saddleback BMX, approved in 2026 in the shadow of the Saddleback Motocross Park."},
   {state:"CA",n:"Western Sportsorama",c:"Orange",co:"Orange",r:"la",s:"closed",lat:33.788,lon:-117.853,f:"1970s",fy:1975,w:"",d:"",sanction:"Unknown",conf:"draft",note:""},
   {state:"CA",n:"Santa Ana Elks",c:"Santa Ana",co:"Orange",r:"la",s:"closed",lat:33.740,lon:-117.868,f:"1970s",fy:1975,w:"",d:"",sanction:"Unknown",conf:"draft",note:"On Lyon Street near the Santa Ana zoo."},
   {state:"CA",n:"Fountain Valley Elks",c:"Fountain Valley",co:"Orange",r:"la",s:"closed",lat:33.709,lon:-117.953,f:"Early 1970s",fy:1973,w:"",d:"",sanction:"Unknown",conf:"draft",note:"Named among the tracks already running when the NBA formed."},
@@ -1031,8 +1065,8 @@ DATA.tracks = [
   {state:"CA",n:"Santa Clarita BMX",c:"Santa Clarita",co:"Los Angeles",r:"la",s:"closed",lat:34.391,lon:-118.542,f:"1970s–80s",fy:1980,w:"",d:"",sanction:"NBL",conf:"draft",note:""},
 
   /* ---------- HISTORIC: INLAND EMPIRE ---------- */
-  {state:"CA",n:"Corona Downhill",c:"Corona",co:"Riverside",r:"ie",s:"closed",lat:33.875,lon:-117.566,f:"1970s",fy:1975,w:"",d:"",sanction:"Unknown",conf:"draft",
-   note:"A legendary downhill. Scot Breithaupt filmed point-of-view footage here for On Any Sunday II in 1978, with a 35mm camera taped to his bike, and recalls a jump of over 75 feet."},
+  {state:"CA",n:"Corona Downhill",c:"Corona",co:"Riverside",r:"ie",s:"closed",lat:33.875,lon:-117.566,f:"By 1976",fy:1976,w:"",d:"",sanction:"ABA (by 1979)",conf:"estimated",
+   note:"Also known as Corona Raceway. A legendary downhill that featured on the first cover of Bicycle Motocross Action (1976), per the BMX News history timeline and USA BMX. Scot Breithaupt filmed point-of-view footage here for On Any Sunday II in 1978, with a 35mm camera taped to his bike, and recalls a jump of over 75 feet."},
   {state:"CA",n:"Snipes Downhill",c:"Norco",co:"Riverside",r:"ie",s:"closed",lat:33.931,lon:-117.549,f:"1970s–80s",fy:1978,w:"",d:"",sanction:"NBL",conf:"draft",note:""},
   {state:"CA",n:"Sunnymead BMX",c:"Moreno Valley",co:"Riverside",r:"ie",s:"closed",lat:33.943,lon:-117.230,f:"Racing through the 1980s",fy:1980,w:"",d:"",sanction:"NBL, later ABA",conf:"draft",
    note:"In the town formerly known as Sunnymead. Riders confirm racing here in 1986."},
@@ -1074,7 +1108,7 @@ DATA.tracks = [
   {state:"CA",n:"Prairie City BMX",c:"Rancho Cordova",co:"Sacramento",r:"sac",s:"closed",lat:38.618,lon:-121.187,f:"1975",fy:1975,w:"",d:"",sanction:"Early sanctioning",conf:"draft",note:"Both downhill and uphill sections."},
   {state:"CA",n:"Roseville Fairgrounds",c:"Roseville",co:"Placer",r:"sac",s:"closed",lat:38.762,lon:-121.272,f:"1975–76",fy:1975,w:"",d:"",sanction:"Early sanctioning",conf:"draft",note:"A semi-downhill at the fairgrounds, predating today's Oak Creek track."},
   {state:"CA",n:"Marysville E Street",c:"Marysville",co:"Yuba",r:"sac",s:"closed",lat:39.146,lon:-121.591,f:"1974",fy:1974,w:"",d:"",sanction:"Early sanctioning",conf:"draft",
-   note:"The original Marysville track, distinct from the later Riverfront site. Associated with Bruce and Linda Minton, who ran several Sacramento-area tracks."},
+   note:"The original Marysville track, distinct from the later Riverfront site. Associated with Bruce and Linda Minton, who ran several Sacramento-area tracks. Its exact site is not known; the pin is Marysville."},
   {state:"CA",n:"Pecan Park",c:"Orangevale",co:"Sacramento",r:"sac",s:"closed",lat:38.678,lon:-121.226,f:"1970s–80s",fy:1980,w:"",d:"",sanction:"Unknown",conf:"draft",note:"Another track in the Minton orbit, later run by Frank Blatt."},
   {state:"CA",n:"Woodland BMX",c:"Woodland",co:"Yolo",r:"sac",s:"closed",lat:38.679,lon:-121.773,f:"1970s",fy:1976,w:"",d:"",sanction:"Unknown",conf:"draft",note:"Recalled as residents-only, turning away riders from neighbouring towns."},
   {state:"CA",n:"Helvetia BMX",c:"West Sacramento",co:"Yolo",r:"sac",s:"closed",lat:38.580,lon:-121.530,f:"1974–75",fy:1974,w:"",d:"",sanction:"NBA",conf:"draft",note:"Held at the Helvetia motocross track."},
@@ -1094,9 +1128,9 @@ DATA.tracks = [
   {state:"CA",n:"Manteca BMX",c:"Manteca",co:"San Joaquin",r:"sjv",s:"closed",lat:37.797,lon:-121.216,f:"1970s–80s",fy:1979,w:"",d:"",sanction:"Unknown",conf:"draft",note:""},
 
   /* ---------- COLORADO — NORTHERN FRONT RANGE ---------- */
-  {state:"CO",n:"Twin Silo BMX",c:"Fort Collins",co:"Larimer",r:"co-nfr",s:"active",lat:40.511833,lon:-105.015689,f:"Unknown",fy:null,w:"https://www.facebook.com/pages/Epic-BMX-Fort-Collins/249487688407626",d:"CO02",sanction:"USA BMX",conf:"verified",
-   note:"5400 Ziegler Rd. Sanctioned race results are posted through November 2026. USA BMX lists the track as Twin Silo BMX; the Facebook page linked here is still titled Epic BMX Fort Collins."},
-  {state:"CO",n:"Dacono BMX",c:"Dacono",co:"Weld",r:"co-nfr",s:"active",lat:40.080637,lon:-104.934701,f:"2001",fy:2001,w:"https://usabmx.com/tracks/1638/about",d:"CO02",sanction:"USA BMX",conf:"verified",
+  {state:"CO",n:"Twin Silo BMX",c:"Fort Collins",co:"Larimer",r:"co-nfr",s:"active",lat:40.511833,lon:-105.015689,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/co-twin-silo-bmx",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"5400 Ziegler Rd. Sanctioned race results are posted through November 2026, and USA BMX lists Wednesday racing from January 2027. USA BMX gives its own page as the track's website."},
+  {state:"CO",n:"Dacono BMX",c:"Dacono",co:"Weld",r:"co-nfr",s:"active",lat:40.080637,lon:-104.934701,f:"2001",fy:2001,w:"https://www.usabmx.com/tracks/co-dacono-bmx",d:"CO02",sanction:"USA BMX",conf:"verified",
    note:"113 Forest Ave. Founded in 2001 and run by the nonprofit BMX of the Rockies, which calls it the “Greatest of All Tracks.” Hosts local races, practices, beginner leagues, clinics and state-level events; sanctioned races continue through December 2026."},
   {state:"CO",n:"Berthoud BMX",c:"Berthoud",co:"Larimer",r:"co-nfr",s:"closed",lat:40.300476,lon:-105.092468,f:"Unknown",fy:null,w:"",d:"CO02",sanction:"USA BMX (ABA-era record)",conf:"estimated",
    note:"From USA BMX's track registry and race-results database. Last sanctioned activity was a practice session on October 29, 2013, and the registry now marks the track inactive. No closure report was found. The Town of Berthoud’s 2023 Berthoud Bike Park is a separate facility and not a race track."},
@@ -1109,21 +1143,21 @@ DATA.tracks = [
 
   /* ---------- COLORADO — DENVER METRO ---------- */
   {state:"CO",n:"Mile High BMX",c:"Denver",co:"Jefferson",r:"co-dm",s:"active",lat:39.652265,lon:-105.1005,f:"Unknown",fy:null,w:"https://usabmx.com/tracks/1947/about",d:"CO02",sanction:"USA BMX",conf:"verified",
-   note:"3606 S Independence St. Calls itself the longest track in Colorado and one of the longest in the USA. The track’s page lists an April–September schedule of Thursday and Sunday racing with Tuesday practice, and notes seasonal closures; sanctioned results are posted through November 2026. County is inferred from the pin."},
-  {state:"CO",n:"County Line BMX",c:"Centennial",co:"Arapahoe",r:"co-dm",s:"active",lat:39.564577,lon:-104.937458,f:"Unknown",fy:null,w:"http://www.sspr.org/county-line-bmx",d:"CO02",sanction:"USA BMX",conf:"verified",
-   note:"8560 S Colorado Blvd. Listed on the South Suburban Parks and Recreation site; sanctioned race results are posted through November 2026."},
+   note:"3606 S Independence St, at the Schaefer Athletic Complex (a Lakewood facility with a Denver mailing address). Calls itself the longest track in Colorado and one of the longest in the USA. The track's page lists an April–September schedule of Thursday and Sunday racing with Tuesday practice, and notes seasonal closures; sanctioned results are posted through November 1, 2026."},
+  {state:"CO",n:"County Line BMX",c:"Centennial",co:"Arapahoe",r:"co-dm",s:"active",lat:39.564577,lon:-104.937458,f:"Unknown",fy:null,w:"https://ssprd.org/County-Line-BMX",d:"CO02",sanction:"USA BMX",conf:"verified",
+   note:"8560 S Colorado Blvd, in David A. Lorenz Regional Park, run by South Suburban Parks and Recreation. Sunday racing and Thursday gate practice April–October; the district lists a 2027 race schedule."},
 
   /* ---------- COLORADO — SOUTHERN FRONT RANGE ---------- */
-  {state:"CO",n:"Cross Creek BMX",c:"Fountain",co:"El Paso",r:"co-sfr",s:"active",lat:38.71276,lon:-104.684705,f:"Unknown",fy:null,w:"https://www.facebook.com/CrossCreekBMXCO",d:"CO03",sanction:"USA BMX",conf:"verified",
-   note:"8115 Parkglen Dr. Sanctioned race results are posted through October 2026."},
+  {state:"CO",n:"Cross Creek BMX",c:"Fountain",co:"El Paso",r:"co-sfr",s:"active",lat:38.71276,lon:-104.684705,f:"Unknown",fy:null,w:"https://ccpmd.specialdistrict.org/cross-creek-bmx",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"8115 Parkglen Dr, in Cross Creek Regional Park. Sanctioned race results are posted through October 3, 2026."},
   {state:"CO",n:"Pikes Peak BMX",c:"Colorado Springs",co:"El Paso",r:"co-sfr",s:"unconfirmed",lat:38.950548,lon:-104.777631,f:"Unknown",fy:null,w:"",d:"CO03",sanction:"USA BMX",conf:"estimated",
-   note:"From USA BMX's track registry and race-results database. 8270 Lexington Dr. The last sanctioned race on record is November 12, 2022; the registry now marks the track inactive and its former USA BMX track page no longer loads. A refurbished track reopened here in April 2019, per KOAA. No closure report was found, so it may still operate without a sanction."},
+   note:"From USA BMX's track registry and race-results database. 8270 Lexington Dr, in the city's Rampart Park. The last sanctioned race on record is November 12, 2022, and the registry now marks the track inactive. A refurbished track reopened here in April 2019, per KOAA, and a January 2026 KRDO story still lists a BMX track among the park's facilities. No closure report was found, so it may still operate without a sanction."},
   {state:"CO",n:"Southern Colorado Indoor BMX",c:"Colorado Springs",co:"El Paso",r:"co-sfr",s:"closed",lat:38.822361,lon:-104.845651,f:"Sanctioned from 2006",fy:null,w:"",d:"CO02",sanction:"USA BMX (ABA-era record)",conf:"estimated",
    note:"From USA BMX's track registry and race-results database. An indoor track. Sanctioned district race records run November 2006 to April 2012, and the registry marks it inactive. Two records exist under this name; they are treated here as one facility."},
 
   /* ---------- COLORADO — CENTRAL & NORTHERN MOUNTAINS ---------- */
-  {state:"CO",n:"Eagle County BMX",c:"Eagle",co:"Eagle",r:"co-mtn",s:"active",lat:39.6422818,lon:-106.8156061,f:"Unknown",fy:null,w:"https://www.facebook.com/eaglecombmx",d:"CO01",sanction:"USA BMX",conf:"verified",
-   note:"1700 Bull Pasture Rd. Sanctioned race results are posted through October 2026."},
+  {state:"CO",n:"Eagle County BMX",c:"Eagle",co:"Eagle",r:"co-mtn",s:"active",lat:39.6422818,lon:-106.8156061,f:"Unknown",fy:null,w:"https://www.eaglebmx.com",d:"CO01",sanction:"USA BMX",conf:"verified",
+   note:"1700 Bull Pasture Rd. Volunteer-run. Sanctioned race results are posted through October 12, 2026."},
   {state:"CO",n:"Crown Mountain BMX Park",c:"El Jebel",co:"Eagle",r:"co-mtn",s:"active",lat:39.3919657,lon:-107.099886,f:"Organization formed 2012",fy:2012,w:"https://usabmx.com/tracks/1964/about",d:"CO01",sanction:"USA BMX",conf:"verified",
    note:"501 Eagle County Drive. Formed in 2012 and run by the nonprofit Roaring Fork Cycling; summer racing is on Thursday evenings, May through September. The track sits within Crown Mountain Park, alongside a paved pump track and dirt-jump lines."},
   {state:"CO",n:"Steamboat Springs BMX",c:"Steamboat Springs",co:"Routt",r:"co-mtn",s:"unconfirmed",lat:40.484715,lon:-106.837696,f:"Sanctioned from 2012",fy:null,w:"https://www.facebook.com/steamboatBMX/",d:"CO01",sanction:"USA BMX",conf:"estimated",
@@ -1132,10 +1166,10 @@ DATA.tracks = [
    note:"From USA BMX's track registry and race-results database. Opened in spring 2011 by the South Park Parks and Recreation District, per its USA BMX listing. The last sanctioned race on record is October 20, 2013, and the registry marks the track inactive; the listing’s race-schedule text appears stale. Not the South Park BMX in Bethel Park, Pennsylvania."},
 
   /* ---------- COLORADO — WESTERN SLOPE ---------- */
-  {state:"CO",n:"Grand Valley BMX",c:"Grand Junction",co:"Mesa",r:"co-ws",s:"active",lat:39.038153,lon:-108.538485,f:"Unknown",fy:null,w:"http://www.grandvalleybmx.com",d:"CO01",sanction:"USA BMX",conf:"verified",
-   note:"2785 U.S. Highway 50. Sanctioned races are posted through December 2026; the track’s page describes Sunday racing from March into mid-December."},
+  {state:"CO",n:"Grand Valley BMX",c:"Grand Junction",co:"Mesa",r:"co-ws",s:"active",lat:39.038153,lon:-108.538485,f:"Unknown",fy:null,w:"https://www.usabmx.com/tracks/co-grand-valley-bmx",d:"CO01",sanction:"USA BMX",conf:"verified",
+   note:"2785 U.S. Highway 50. Sanctioned races are posted through December 13, 2026; the track's page describes Sunday racing from March into mid-December. The club moved here from an older track at the back of the Grand Junction fairgrounds, per USA BMX (2015)."},
   {state:"CO",n:"Montrose BMX",c:"Montrose",co:"Montrose",r:"co-ws",s:"closed",lat:38.489078,lon:-107.87261,f:"Unknown",fy:null,w:"",d:"CO01",sanction:"USA BMX (ABA-era record)",conf:"estimated",
-   note:"From USA BMX's track registry and race-results database. USA BMX listings place the track at the Montrose County Fairgrounds. The last sanctioned activity on record is a practice session on October 31, 2013, and the registry marks the track inactive."},
+   note:"From USA BMX's track registry and race-results database. 1001 N 2nd St, at the Montrose County Fairgrounds. The last sanctioned activity on record is a practice session on October 31, 2013, and the registry marks the track inactive."},
   {state:"CO",n:"Olathe BMX",c:"Olathe",co:"Montrose",r:"co-ws",s:"closed",lat:38.605989,lon:-107.983289,f:"Unknown",fy:null,w:"",d:"CO01",sanction:"USA BMX (ABA-era record)",conf:"estimated",
    note:"From USA BMX's track registry and race-results database. The last sanctioned race on record is September 28, 2013, and the registry marks the track inactive."},
   {state:"CO",n:"Montrose West BMX",c:"Naturita",co:"Montrose",r:"co-ws",s:"unconfirmed",lat:38.220979,lon:-108.57293,f:"Sanctioned from 2017",fy:null,w:"https://www.facebook.com/montrosewestbmx/",d:"CO03",sanction:"USA BMX",conf:"estimated",
@@ -1144,10 +1178,10 @@ DATA.tracks = [
   /* ---------- COLORADO — SOUTHWEST & SAN LUIS VALLEY ---------- */
   {state:"CO",n:"Durango BMX",c:"Durango",co:"La Plata",r:"co-sw",s:"active",lat:37.248325,lon:-107.873152,f:"Unknown",fy:null,w:"http://dgobmx.com/",d:"CO03",sanction:"USA BMX",conf:"verified",
    note:"360 S Camino del Rio. Sanctioned race results are posted through October 2026."},
-  {state:"CO",n:"Cortez BMX",c:"Cortez",co:"Montezuma",r:"co-sw",s:"active",lat:37.355946,lon:-108.566095,f:"Unknown",fy:null,w:"http://www.cortezbmx.org",d:"CO03",sanction:"USA BMX",conf:"verified",
-   note:"1425 E Empire St, near Parque Da Vida. The season runs mid-May to the end of September, with racing Monday nights and every other Saturday."},
-  {state:"CO",n:"Higher Ground BMX",c:"La Jara",co:"Conejos",r:"co-sw",s:"active",lat:37.2715698,lon:-105.9509626,f:"Opened August 2026",fy:2026,w:"https://www.usabmx.com/news-and-media/6/2026-08-07/USA-BMX-Track-Development-Expands-in-Colorado-with-Grand-Opening-of-Higher-Ground-BMX-in-La-Jara?id=2110",d:"CO03",sanction:"USA BMX",conf:"verified",
-   note:"A new nonprofit track whose grand opening was August 15, 2026. USA BMX describes it as the highest-elevation sanctioned track in the nation, at 7,605 feet. Its press release gives 312 S. Main St; the registry lists 635 Main Street South."}
+  {state:"CO",n:"Cortez BMX",c:"Cortez",co:"Montezuma",r:"co-sw",s:"active",lat:37.355946,lon:-108.566095,f:"Unknown",fy:null,w:"https://usabmx.com/tracks/1621/about",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"1425 E Empire St, the Baxter Family BMX Track at Parque de Vida. The season runs mid-May to the end of September, with racing Monday nights and every other Saturday."},
+  {state:"CO",n:"Higher Ground BMX",c:"La Jara",co:"Conejos",r:"co-sw",s:"active",lat:37.2715698,lon:-105.9509626,f:"Opened August 2026",fy:2026,w:"https://www.highergroundbmx.org",d:"CO03",sanction:"USA BMX",conf:"verified",
+   note:"A new nonprofit track at 312 S. Main St, whose grand opening was August 15, 2026. USA BMX describes it as the highest-elevation sanctioned track in the nation, at 7,605 feet. The registry lists the address as 635 Main Street South."}
 ];
 
 /* --------------------------------------------------------------------------
@@ -1168,7 +1202,7 @@ DATA.growth = [
   {year:2010, low:44, mid:48, high:54, conf:"verified",  basis:"ANCHOR POINT: 48 distinct California tracks counted directly in the archived ABA + NBL statewide directory."},
   {year:2015, low:30, mid:38, high:46, conf:"estimated", basis:"Consolidation after the 2011 ABA–NBL merger into USA BMX."},
   {year:2020, low:20, mid:27, high:34, conf:"estimated", basis:"Continued attrition; pandemic closures compound rising land and insurance costs."},
-  {year:2025, low:15, mid:21, high:28, conf:"estimated", basis:"17 tracks confirmed racing on current published schedules, plus an unknown share of the 30-odd tracks carried from the older directory that were not individually reconfirmed."}
+  {year:2025, low:26, mid:30, high:36, conf:"estimated", basis:"26 tracks confirmed racing on current published schedules in the December 2026 recheck, plus an unknown share of the 24 tracks named in older directories that were not individually reconfirmed."}
 ];
 
 /* --------------------------------------------------------------------------
@@ -1230,7 +1264,7 @@ DATA.sources = [
   ["Visit Camarillo, Pleasant Valley Recreation &amp; Park District, and USA BMX","Freedom Park BMX Raceway in Camarillo — location, sanction and operating history.","CA"],
   ["ABC10 Sacramento (May 2024)","The USA BMX Nor-Cal Nationals at Oak Creek BMX: roughly 4,000 attendees and an estimated $1.5 million in local spending.","CA"],
   ["Wikipedia — ABA, NBL, NBA and UBR articles","Sanctioning body founding and dissolution dates used in the timeline, and Ernie Alexander's Yarnell downhill track."],
-  ["University of BMX and Legend Bike Co. histories","Early 1970s track names, the B.U.M.S. lot at 7th and Lew in Long Beach, and the On Any Sunday chain of influence.","CA"],
+  ["University of BMX and Legend Bike Co. histories","Early 1970s track names, the B.U.M.S. lot in Long Beach, and the On Any Sunday chain of influence.","CA"],
   ["BMXmuseum.com forums — SoCal and NorCal track history threads","Rider recollection, and the single largest source of historic track names here. Every \u201cDraft\u201d record leans on it. Not independently verified, and riders correct each other within the threads.","CA"],
   ["Bermstyle — NorCal bike park and BMX track listings","Cross-confirmation for Livermore and San Ramon.","CA"],
   ["Livermore Area Recreation and Park District — BMX Park at Bill Payne","The district's own description and location of its BMX course, which corrected the earlier Livermore address.","CA"],
@@ -1242,6 +1276,16 @@ DATA.sources = [
   ["USA BMX track pages \u2014 Mile High, Dacono, Cortez and Crown Mountain","Each track's own description: Dacono's 2001 founding and nonprofit operator, Crown Mountain's 2012 formation, seasons and race days.","CO"],
   ["USA BMX press release \u2014 Higher Ground BMX grand opening (August 7, 2026)","Higher Ground BMX in La Jara: the August 15, 2026 opening, the nonprofit operator, the 7,605-foot elevation claim and the 312 S. Main St address.","CO"],
   ["KOAA News 5 \u2014 \u201cBMX bikers are pumped\u201d (April 2019)","Pikes Peak BMX: the refurbished track reopened at Lexington Dr in April 2019.","CO"],
+  ["USA BMX \u2014 track pages, race results and directions (December 2026 recheck)","Current racing at Imperial Valley, Apple Valley, Yucaipa, Whittier Narrows, Woodward Park, Spreckels Park, Hanford, Lemoore, Redwood Empire, Boomtown, Rusty Bowl and McKinleyville; map pins for most active tracks, taken from each track page's directions link.","CA"],
+  ["San Jos\u00e9 Spotlight (November 2026)","Morgan Hill's new track: October 2026 groundbreaking and an early 2027 opening, with no local track racing in the meantime.","CA"],
+  ["Kym Kemp \u2014 Redheaded Blackbelt (2026)","McKinleyville BMX: the August 22, 2026 opening and its USA BMX sanction.","CA"],
+  ["Riverside and Beyond, and the track's own Facebook notice (December 2017)","The closure of Palm Springs BMX.","CA"],
+  ["Lake County News (August 2007)","The Lake County BMX track in Lakeport.","CA"],
+  ["Elings Park","Location of the Santa Barbara BMX track inside Elings Park.","CA"],
+  ["Wikipedia \u2014 Scot Breithaupt, Ascot Park, Newhall and Signal Hill articles","The B.U.M.S. lot at 7th St and Bellflower Blvd, Signal Hill's 1974 track, and coordinates for the Ascot Park, Newhall, Signal Hill and Lakeport pins.","CA"],
+  ["Bicycle Motocross News and early BMX magazine track listings (1973\u20131978), as cited by Wikipedia, University of BMX and BMX News","Founding years and listings for several 1970s California tracks, now tiered Estimated rather than Draft.","CA"],
+  ["Conejo Valley Guide","The February 2019 closure of Sycamore BMX.","CA"],
+  ["KRDO (January 2026) and South Suburban Parks and Recreation","Pikes Peak BMX in Rampart Park, and County Line BMX's operator and web page.","CO"],
   ["Google Trends — US search interest for \u201cBMX\u201d, 2004–present","Digitized from a screenshot supplied by the user; annual averages are approximate."]
 ];
 
