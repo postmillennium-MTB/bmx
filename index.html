@@ -2182,7 +2182,7 @@ function renderTab(id){
   $$(".tab").forEach(b=> b.setAttribute("aria-selected", String(b.dataset.tab===tab.id)));
   $("#panels").innerHTML = `<div class="panel" role="tabpanel" aria-labelledby="tab-${tab.id}">${tab.render()}</div>`;
   wireControls();
-  if(tab.id==="map") wireMap();
+  if(tab.id==="map"){ wireMap(); refreshFiltered(); }   // a filter set on another tab applies to a freshly drawn map too
   if(tab.id==="directory") wireTable();
   if(tab.id==="overview") wireOverview();
   updateCounts();
