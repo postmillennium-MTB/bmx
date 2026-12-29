@@ -134,3 +134,7 @@ This is a first-pass compilation, not a registry. California has had well over 3
 ## License / attribution
 
 Internal PMR tool. Track data is compiled from public sources cited in the Method & Sources tab; verify before using anywhere that accuracy matters.
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).
